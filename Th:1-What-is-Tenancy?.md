@@ -1,4 +1,4 @@
-## Tenancy is your dedicated and secure space in Oracle Cloud where all your cloud resources are stored and managed.
+## Definition: Tenancy is your dedicated and secure space in Oracle Cloud where all your cloud resources are stored and managed.
 ###  Think of OCI like an apartment building:
 
 ###  Building = Oracle Cloud
