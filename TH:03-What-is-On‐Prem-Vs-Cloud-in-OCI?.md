@@ -50,7 +50,7 @@ Needs internet
 
 <img width="840" height="386" alt="image" src="https://github.com/user-attachments/assets/eac7f24b-c8ed-49f7-b8ed-c0c9afbeb3b8" />
 
-Final Easy Line:
+## Final Easy Line:
 
 👉 On-Prem = You manage everything
 👉 Cloud (OCI) = Oracle manages infrastructure, you use it
