@@ -7,7 +7,7 @@ A container to group resources (VMs, databases, networks, etc.)
 A way to manage access and permissions
 A tool to separate environments (like Dev, Test, Prod)
 
- Simple Real-Life Analogy
+** Simple Real-Life Analogy**
 
 Imagine your cloud account is a company office building:
 
@@ -20,7 +20,7 @@ Each department has:
 Its own access rules ✅
 Its own resources ✅
 
-We can create compartments like:
+**We can create compartments like:**
 
 `` Dev
 ``
@@ -43,7 +43,7 @@ We can create compartments like:
 
 
 
-🏢 Real-World Example: Amazon
+**🏢 Real-World Example: Amazon**
 
 Think of Amazon as a big company with multiple teams:
 
