@@ -1,6 +1,6 @@
 # What is a Compartment in OCI?
 
-A Compartment is like a folder inside your cloud account where you organize and control resources.
+**A Compartment is like a folder inside your cloud account where you organize and control resources.**
 
 👉 Think of it as:
 A container to group resources (VMs, databases, networks, etc.)
