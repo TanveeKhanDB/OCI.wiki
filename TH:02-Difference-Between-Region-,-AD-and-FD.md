@@ -42,11 +42,11 @@ Like separate power/network groups
 👉 FD = Different rooms inside a building
 
 ## 🧠 Easy Visualization (Hierarchy)
-Region (City)
+`Region `(City)
 
-   └── AD (Building)
+ `AD `(Building)
 
-         └── FD (Room)
+ `FD `(Room)
 
 
 <img width="407" height="627" alt="image" src="https://github.com/user-attachments/assets/ad2f2b7a-fd12-47ad-864a-9c4638b36310" />
