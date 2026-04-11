@@ -22,13 +22,19 @@ Its own resources ✅
 
 We can create compartments like:
 
-Dev
-Testing
-Production
+`` Dev
+``
+``Testing
+``
+
+``Production
+``
 
 Graphical Representation:
 
-<img width="1296" height="623" alt="image" src="https://github.com/user-attachments/assets/c223533a-8805-4aea-af24-88bb8291ff89" />
+<img width="810" height="348" alt="image" src="https://github.com/user-attachments/assets/7224ae8a-4704-47e5-8090-b461c5761258" />
+
+<img width="1257" height="612" alt="image" src="https://github.com/user-attachments/assets/3ef92fe2-4777-48f2-809a-8e555f165ceb" />
 
 <img width="1290" height="677" alt="image" src="https://github.com/user-attachments/assets/d341ada7-6039-4c5a-9777-c5f143200669" />
 
