@@ -40,7 +40,7 @@ Policy:
 
 ***
 
-**🔑 Common Actions in OCI Policies**
+## **🔑 Common Actions in OCI Policies**
 
 `inspect `
 → view basic info
