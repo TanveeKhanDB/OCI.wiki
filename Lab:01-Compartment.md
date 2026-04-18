@@ -63,3 +63,28 @@ Think of Amazon as a big company with multiple teams:
 **👉 In OCI, each of these teams would have its own Compartment**
 <img width="897" height="357" alt="image" src="https://github.com/user-attachments/assets/f2623f39-26ca-4507-9fc9-46f1097d0cfe" />
 
+***
+
+
+
+**DEMO**
+Go to home/burger Menu.
+
+<img width="1848" height="938" alt="image" src="https://github.com/user-attachments/assets/eeab6dce-34e1-41a5-a3be-bd496da8ac50" />
+
+<img width="1857" height="830" alt="image" src="https://github.com/user-attachments/assets/38a62c6a-e0d6-4ee7-bcff-fe8c3bf90e0f" />
+
+<img width="1847" height="808" alt="image" src="https://github.com/user-attachments/assets/9a72b958-025c-4c40-a0ba-f0d566fad507" />
+
+<img width="1147" height="595" alt="image" src="https://github.com/user-attachments/assets/36a33a8f-12bf-4774-8f0e-6b6c9348bc8c" />
+
+<img width="1516" height="708" alt="image" src="https://github.com/user-attachments/assets/e72c8c34-e998-4d52-ba56-c1a0280ea97e" />
+
+<img width="932" height="705" alt="image" src="https://github.com/user-attachments/assets/5477eb78-c307-428a-94af-b215fe844482" />
+
+<img width="1661" height="793" alt="image" src="https://github.com/user-attachments/assets/22ff355c-98e9-497f-8ef2-9120752426ce" />
+
+
+
+
+
