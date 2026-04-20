@@ -1,3 +1,4 @@
+# IAM Policy
 **Definition: An IAM Policy is a set of rules that define WHAT users/groups can DO with WHICH resources.**
 **Ultimately It is the "bridge" that connects the Who (Group) to the What (Verb/Resource) and the Where (Compartment).**
 
@@ -72,6 +73,9 @@ Policy:
 
 <img width="1190" height="532" alt="image" src="https://github.com/user-attachments/assets/bc143edc-3747-4d9e-b4cb-8de2b4db8c17" />
 
+`**Note:You can create only 500 policies per compartement.**`
+
+***
 
 ****🏢 Real-Life Analogy****
 
