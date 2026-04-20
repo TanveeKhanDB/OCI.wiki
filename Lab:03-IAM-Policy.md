@@ -1,4 +1,5 @@
-# An IAM Policy is a set of rules that define WHAT users/groups can DO with WHICH resources.
+**Definition: An IAM Policy is a set of rules that define WHAT users/groups can DO with WHICH resources.**
+**Ultimately It is the "bridge" that connects the Who (Group) to the What (Verb/Resource) and the Where (Compartment).**
 
 **It connects:**
 
@@ -55,6 +56,21 @@ Policy:
 → full control
 
 
+***
+**Steps to define policy in OCI**
+
+
+<img width="655" height="670" alt="image" src="https://github.com/user-attachments/assets/dd78526e-ec0a-4c9c-8224-240d0e77122f" />
+
+
+<img width="666" height="391" alt="image" src="https://github.com/user-attachments/assets/28fcada6-5dc0-4733-9768-15caf06a55e4" />
+
+
+
+<img width="956" height="717" alt="image" src="https://github.com/user-attachments/assets/2f6d8aef-2cea-42da-852f-0a298b0f62cc" />
+
+
+<img width="1190" height="532" alt="image" src="https://github.com/user-attachments/assets/bc143edc-3747-4d9e-b4cb-8de2b4db8c17" />
 
 
 ****🏢 Real-Life Analogy****
