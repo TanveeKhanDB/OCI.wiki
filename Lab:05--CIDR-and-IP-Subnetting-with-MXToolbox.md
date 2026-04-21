@@ -33,3 +33,21 @@ Bigger number after / → smaller network
 /30 → very small
 
 <img width="797" height="518" alt="image" src="https://github.com/user-attachments/assets/e049ef8d-e19c-4da2-8bdd-b2a80e2ee9ee" />
+
+***
+# IP Subnetting
+
+***
+
+
+
+***
+
+
+**🧾 Final One-Line Summary**
+
+👉 `CIDR defines IP range`
+
+` Subnetting splits that range into smaller networks`
+
+` MXToolbox helps you check and validate them`
