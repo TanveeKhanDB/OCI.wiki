@@ -87,3 +87,64 @@ We borrow 1 bit from host part:
 ` Subnetting splits that range into smaller networks`
 
 ` MXToolbox helps you check and validate them`
+
+***
+# MXToolbox
+MXToolbox is a web-based toolset used by network engineers and cloud architects to:
+
+Check DNS records
+Analyze IP addresses
+Troubleshoot email (MX records)
+Detect blacklisting issues
+Test network connectivity
+
+[MS TOOL BOX](https://mxtoolbox.com/subnetcalculator.aspx)
+
+<img width="1028" height="657" alt="image" src="https://github.com/user-attachments/assets/719743e4-590d-4cad-8121-2a2ca9bdebc8" />
+
+**Usages**:
+**1. DNS Troubleshooting**
+Check A, MX, TXT, SPF records
+Verify domain configuration
+
+👉 Example:
+
+Your website not loading → check DNS mapping
+
+
+**📧 2. Email (MX Record) Testing**
+Verifies mail server configuration
+Helps fix email delivery issues
+
+👉 Example:
+
+Emails going to spam → check SPF/DKIM
+
+
+**🚫 3. Blacklist Monitoring**
+Checks if your server IP is blacklisted
+
+👉 Important for:
+
+Email servers
+Public-facing apps
+
+**🌐 4. IP & Network Analysis**
+Shows:
+IP details
+Reverse DNS
+Host information
+⚡ 5. Connectivity Tests
+Ping
+SMTP test
+Port checks
+
+👉 Helps debug:
+
+Server not reachable
+Port blocked
+
+***
+
+👉 In short:
+It helps you quickly diagnose network & DNS problems from a single place
