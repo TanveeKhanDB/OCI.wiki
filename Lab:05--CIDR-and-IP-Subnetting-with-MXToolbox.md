@@ -32,10 +32,46 @@ Bigger number after / → smaller network
 
 /30 → very small
 
-<img width="797" height="518" alt="image" src="https://github.com/user-attachments/assets/e049ef8d-e19c-4da2-8bdd-b2a80e2ee9ee" />
 
 ***
 # IP Subnetting
+
+**IP Subnetting is the process of dividing a large network into smaller, manageable networks (subnets).**
+
+Below are the benifits:
+
+*  Improve security
+*  Better performance
+*  Easy management
+*  Efficient IP usage
+
+**Step 1: Start with a Network**
+
+192.168.1.0/24
+Total IPs = 256
+Usable IPs = 254
+
+**Step 2: Need 2 Subnets**
+
+We borrow 1 bit from host part:
+
+192.168.1.0/25
+192.168.1.128/25
+
+**Step 3: Result**
+
+
+<img width="807" height="192" alt="image" src="https://github.com/user-attachments/assets/ab709f20-58cb-4591-ac5e-ed8de4c97b85" />
+
+
+**Example: 02**
+
+<img width="1118" height="460" alt="image" src="https://github.com/user-attachments/assets/266667e4-2eac-46cf-9147-5dcd6d6de3cb" />
+
+**Example: 03**
+
+<img width="797" height="518" alt="image" src="https://github.com/user-attachments/assets/e049ef8d-e19c-4da2-8bdd-b2a80e2ee9ee" />
+
 
 ***
 
