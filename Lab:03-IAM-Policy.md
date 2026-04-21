@@ -45,16 +45,17 @@ Policy:
 ## **🔑 Common Actions in OCI Policies**
 
 `inspect `
-→ view basic info
+→ view basic info (Auditing purpose)
+
 
 `read `
-→ see full details
+→ see full details (Monitoring purpose)
 
 `use `
-→ use resource (but not change)
+→ use resource (but not change) (Day to Day admin task i.e CPU +/-)
 
 `manage` 
-→ full control
+→ full control (Most powerfull)
 
 
 ***
