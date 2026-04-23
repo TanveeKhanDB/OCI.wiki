@@ -19,3 +19,6 @@ It behaves like a computer/server where you can:
 * 💾 Storage (Block Volume / Boot Volume)
 * 🌐 Network (VCN, Subnet, IP)
 * 🖥️ Operating System (Linux/Windows)
+
+<img width="690" height="676" alt="image" src="https://github.com/user-attachments/assets/9d7005be-26b7-422d-ab0f-6b82fdfa328c" />
+
