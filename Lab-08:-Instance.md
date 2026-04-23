@@ -12,8 +12,10 @@ It behaves like a computer/server where you can:
 **An instance is created using:**
 
 * 🧠 CPU (OCPU) → processing power
+
+` 1 OCPU=2 Virtual CPU`
+
 * 🧮 Memory (RAM)
-     2 Virtual CPU= 1 OCPU
 * 💾 Storage (Block Volume / Boot Volume)
 * 🌐 Network (VCN, Subnet, IP)
 * 🖥️ Operating System (Linux/Windows)
