@@ -11,9 +11,7 @@ It behaves like a computer/server where you can:
 
 **An instance is created using:**
 
-* 🧠 CPU (OCPU) → processing power
-
-` 1 OCPU=2 Virtual CPU`
+* 🧠 CPU (OCPU) → processing power ` 1 OCPU=2 Virtual CPU`
 
 * 🧮 Memory (RAM)
 * 💾 Storage (Block Volume / Boot Volume)
