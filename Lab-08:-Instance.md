@@ -94,6 +94,27 @@ Select shape:RAM
 <img width="1872" height="632" alt="image" src="https://github.com/user-attachments/assets/90a4103c-b9ef-44db-80ab-34ec421b95f1" />
 
 
+<img width="774" height="816" alt="image" src="https://github.com/user-attachments/assets/86d79ddd-b84f-4687-8ef7-77c9ccd9a13d" />
+
+<img width="1868" height="502" alt="image" src="https://github.com/user-attachments/assets/770be53d-ef86-43f0-a35c-6bf1ad105d73" />
+
+<img width="1718" height="845" alt="image" src="https://github.com/user-attachments/assets/3b6dec29-3edd-4f8d-ad81-8befaceda92d" />
+
+<img width="1782" height="853" alt="image" src="https://github.com/user-attachments/assets/5afd63eb-a917-4854-830f-95c920ea994d" />
+
+<img width="1852" height="628" alt="image" src="https://github.com/user-attachments/assets/6aee2ae4-76ef-445b-b348-27b38853c1d5" />
+
+`**Termination:**`
+<img width="1897" height="885" alt="image" src="https://github.com/user-attachments/assets/02fde49a-384c-4e52-849f-a02547fb6864" />
+
+Always choose this option else will be charge for this even the deletion of our instance.
+
+<img width="612" height="218" alt="image" src="https://github.com/user-attachments/assets/022bc2d9-6153-4c36-b861-275c6a99542d" />
+<img width="1896" height="812" alt="image" src="https://github.com/user-attachments/assets/802aa9d4-02f9-40ee-9c57-300704e356c1" />
+<img width="1580" height="370" alt="image" src="https://github.com/user-attachments/assets/b9aba830-f86f-4999-836c-915f88cf663f" />
+
+
+
 
 
 
