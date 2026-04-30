@@ -27,3 +27,8 @@ Critical for reliable services.
 
 
 <img width="1157" height="653" alt="image" src="https://github.com/user-attachments/assets/9d6fd88a-518b-4d07-80fb-a271ff3f9aee" />
+
+***
+
+**Steps to create Performance Monitoring and Alerting for CPU**
+
