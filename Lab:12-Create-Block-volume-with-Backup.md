@@ -159,3 +159,11 @@ Scenario C: Instance Scaling
 
 
 
+Run below command to verify existing volume in server
+
+`lsblk`
+
+
+<img width="765" height="447" alt="image" src="https://github.com/user-attachments/assets/46506969-9ca4-4d0c-a37a-15c060404598" />
+
+
