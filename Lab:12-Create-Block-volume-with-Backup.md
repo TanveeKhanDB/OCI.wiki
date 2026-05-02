@@ -44,6 +44,7 @@ Two types:
 How volume connects to server:
 
 **iSCSI** → network-based connection
+
 **Paravirtualized** → VM optimized virtual connection
 
 
@@ -98,6 +99,8 @@ Scenario C: Instance Scaling
 
 `Older Linux / Windows images`
 
+`Not work with windos OS`
+
 
 **👉 Best performance, more setup**
 
@@ -112,6 +115,9 @@ Scenario C: Instance Scaling
 `Lower IOPS than iSCSI`
 
 `Used for:Modern VM instances`
+
+`Only work with Oracle Linux`
+
 
 
 **👉 Easy to use, slightly lower performance**
@@ -137,4 +143,19 @@ Scenario C: Instance Scaling
 
 
 <img width="403" height="790" alt="image" src="https://github.com/user-attachments/assets/8c64b14d-1532-433d-a037-58186f9dc2ec" />
+
+***
+
+
+**Steps to create Block volume with backup in OCI**
+
+<img width="1160" height="692" alt="image" src="https://github.com/user-attachments/assets/92001663-8400-4928-8379-80cfceb85e6d" />
+<img width="967" height="632" alt="image" src="https://github.com/user-attachments/assets/43d59748-9406-438d-a18d-827d2babad19" />
+<img width="982" height="786" alt="image" src="https://github.com/user-attachments/assets/03bb7999-1ff8-414b-b1d6-5f9f20abc9f9" />
+<img width="1263" height="587" alt="image" src="https://github.com/user-attachments/assets/2045e8f5-714c-4537-a02a-4dafdf78c697" />
+<img width="1177" height="715" alt="image" src="https://github.com/user-attachments/assets/6b5d56fe-e786-4a37-9232-8f1bddfe84c4" />
+<img width="1518" height="833" alt="image" src="https://github.com/user-attachments/assets/fca68898-3e16-4b0a-869e-da2936970c6b" />
+<img width="1917" height="832" alt="image" src="https://github.com/user-attachments/assets/d5f1ce85-979d-4cd1-9dba-5b4e595f3b48" />
+
+
 
