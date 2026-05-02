@@ -12,37 +12,47 @@ Data stays safe even if instance is stopped or deleted.
 
 👉 Simple: Block Volume = detachable cloud hard disk
 
-
-** Main Components**
+**Main Components**
 
 To use Block Volume, you need:
 
-a) Instance
-A VM or Bare Metal server in OCI
-This is where volume gets attached
-b) Volume
+**a) Instance**
+
+`A VM or Bare Metal server in OCI`
+
+`This is where volume gets attached`
+
+**b) Volume**
 
 Two types:
 
-Block Volume → extra storage disk
-Boot Volume → OS disk used to boot server
-c) Volume Attachment
+**Block Volume** → `extra storage disk`
 
+**Boot Volume** →` OS disk used to boot server`
+
+
+**c) Volume Attachment**
 How volume connects to server:
 
-iSCSI → network-based connection
-Paravirtualized → VM optimized virtual connection
+**iSCSI** → network-based connection
+**Paravirtualized** → VM optimized virtual connection
 
 
-3) Why Use Block Volume?
+
+**3) Why Use Block Volume?**
 
 Block Volume is mainly used for:
 
 Add extra storage to server
+
 Store application / DB data
+
 Keep data safe even after instance termination
+
 Move storage between servers
+
 Improve performance
+
 Scale server storage anytime
 
 👉 Simple: Use Block Volume when server needs flexible extra storage
