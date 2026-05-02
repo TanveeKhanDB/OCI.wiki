@@ -1,3 +1,5 @@
+
+***
 # What is instance
 
 **Instance is a virtual server in the cloud that provides compute power, offering scalability, flexibility, and cost efficiency compared to traditional physical servers.**
@@ -113,6 +115,40 @@ Always choose this option else will be charge for this even the deletion of our 
 <img width="1896" height="812" alt="image" src="https://github.com/user-attachments/assets/802aa9d4-02f9-40ee-9c57-300704e356c1" />
 <img width="1580" height="370" alt="image" src="https://github.com/user-attachments/assets/b9aba830-f86f-4999-836c-915f88cf663f" />
 
+
+***
+
+Download Puttygen as per your laptop configuartion:
+
+Upload pvt key
+Now save pvt key (Encrypted formate)
+<img width="802" height="572" alt="image" src="https://github.com/user-attachments/assets/caef8538-0cca-4071-8159-083af693446e" />
+
+Go the Instance and choose Public IP to login via Putty
+
+<img width="1172" height="432" alt="image" src="https://github.com/user-attachments/assets/8b2cea47-393f-4f62-900c-2f0a44ee47c6" />
+
+Paste the same in Putty:
+<img width="597" height="543" alt="image" src="https://github.com/user-attachments/assets/78209050-dae0-46dd-ac60-4b638140f6f2" />
+
+After uploading the Private key in SSH->Aut option
+
+<img width="807" height="567" alt="image" src="https://github.com/user-attachments/assets/e2868169-d298-408e-8044-943a5d3e6136" />
+
+
+<img width="797" height="595" alt="image" src="https://github.com/user-attachments/assets/c82a4ee0-d767-44ae-8d81-fccd5e4728b4" />
+
+Will use IP and user name as per our Instance details:
+<img width="1057" height="726" alt="image" src="https://github.com/user-attachments/assets/7d4d2902-e6bd-47af-82e3-66b452041e59" />
+
+
+<img width="760" height="232" alt="image" src="https://github.com/user-attachments/assets/1a081403-9d28-4662-bde3-d77b1135422a" />
+
+Switch to root user:
+<img width="507" height="110" alt="image" src="https://github.com/user-attachments/assets/5cd35b17-74ed-462b-b8e7-ec9c841ae4f3" />
+
+TO know the OS version:
+<img width="653" height="178" alt="image" src="https://github.com/user-attachments/assets/08d5382f-48dd-4018-9798-a660b65f1042" />
 
 
 
