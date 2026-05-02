@@ -251,5 +251,7 @@ add in last line of fstab file
 
 
 
+Getting Error:
+<img width="1145" height="262" alt="image" src="https://github.com/user-attachments/assets/193ab6fe-2d31-414a-8a65-7346f073c177" />
 
 
