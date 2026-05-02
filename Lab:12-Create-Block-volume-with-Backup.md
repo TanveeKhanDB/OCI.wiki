@@ -14,8 +14,12 @@ Move to another server
 Resize
 Change performance
 Data stays safe even if instance is stopped or deleted.
-
 👉 Simple: Block Volume = detachable cloud hard disk
+
+
+<img width="922" height="458" alt="image" src="https://github.com/user-attachments/assets/9e351c53-f710-4087-8090-9278d213c153" />
+
+
 
 **Main Components**
 
