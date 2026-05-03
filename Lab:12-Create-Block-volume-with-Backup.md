@@ -152,12 +152,20 @@ Scenario C: Instance Scaling
 <img width="1160" height="692" alt="image" src="https://github.com/user-attachments/assets/92001663-8400-4928-8379-80cfceb85e6d" />
 <img width="967" height="632" alt="image" src="https://github.com/user-attachments/assets/43d59748-9406-438d-a18d-827d2babad19" />
 <img width="982" height="786" alt="image" src="https://github.com/user-attachments/assets/03bb7999-1ff8-414b-b1d6-5f9f20abc9f9" />
+
+
 <img width="1263" height="587" alt="image" src="https://github.com/user-attachments/assets/2045e8f5-714c-4537-a02a-4dafdf78c697" />
+
 <img width="1177" height="715" alt="image" src="https://github.com/user-attachments/assets/6b5d56fe-e786-4a37-9232-8f1bddfe84c4" />
+
 <img width="1518" height="833" alt="image" src="https://github.com/user-attachments/assets/fca68898-3e16-4b0a-869e-da2936970c6b" />
+
 <img width="1917" height="832" alt="image" src="https://github.com/user-attachments/assets/d5f1ce85-979d-4cd1-9dba-5b4e595f3b48" />
 
 
+`OCI provide option to switch your BV to another compartment hence I have moved it to Hub_storage_and_compute_comarptment`
+
+<img width="1918" height="853" alt="image" src="https://github.com/user-attachments/assets/de9215b1-335d-4452-b36f-6be837caf910" />
 
 Run below command to verify existing volume in server
 
