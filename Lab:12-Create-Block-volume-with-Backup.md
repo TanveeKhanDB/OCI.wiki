@@ -256,3 +256,12 @@ add in last line of fstab file used to mount is permantly to linux OS hence afte
 
 <img width="1300" height="725" alt="image" src="https://github.com/user-attachments/assets/2e05347f-e603-4954-b196-34470026f4be" />
 
+***
+
+# Steps to Reboot Instance in OCI
+
+<img width="926" height="642" alt="image" src="https://github.com/user-attachments/assets/6dcaab46-5d79-4f12-a4b5-cc218e40babb" />
+
+<img width="1172" height="452" alt="image" src="https://github.com/user-attachments/assets/eb10a5f2-6bac-40af-b847-aa7cb39b6728" />
+
+<img width="1892" height="830" alt="image" src="https://github.com/user-attachments/assets/6194dbd0-79bd-44bb-8440-183b47c06a2d" />
