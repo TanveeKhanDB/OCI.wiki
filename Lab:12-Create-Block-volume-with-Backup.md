@@ -245,13 +245,14 @@ We will mount this volume permanantly in /etc/fstab or else after server reboot 
 
 `vi /etc/fstab`
 
-add in last line of fstab file
+add in last line of fstab file used to mount is permantly to linux OS hence after reboot it will be there.
 
 `/dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2`
 
 
 
-Getting Error:
-<img width="1145" height="262" alt="image" src="https://github.com/user-attachments/assets/193ab6fe-2d31-414a-8a65-7346f073c177" />
+**Mounted sucessfully:**
 
+
+<img width="1300" height="725" alt="image" src="https://github.com/user-attachments/assets/2e05347f-e603-4954-b196-34470026f4be" />
 
