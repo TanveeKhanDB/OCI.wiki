@@ -25,6 +25,11 @@
 
 `https://objectstorage.eu-frankfurt-1.oraclecloud.com/p/zAeOzdvJDtmqibmEZd-fBgFd2wTOnlqprpl5t2XaIta2ATLz04StWyNRN5FB9_E4/n/froqh6dvllfq/b/TK_bucket1/o/a-dynamic-youtube-banner-design-featurin_Y5y_PpO2S0OQFoeA8reNUA_QwND4gZ2TSOexQDvnajWAw%20(1).jpg`
 
+<img width="1617" height="705" alt="image" src="https://github.com/user-attachments/assets/bc85b9b5-c74a-4683-a91a-631011c3876a" />
+
+
+
+
 
 <img width="1870" height="544" alt="image" src="https://github.com/user-attachments/assets/7524636c-70f1-48ab-b028-d8ef86d18bcb" />
 
@@ -56,7 +61,7 @@
 
 <img width="1226" height="661" alt="image" src="https://github.com/user-attachments/assets/8ad6f0dc-128a-496a-aac7-c8c1ca982adb" />
 
-<img width="1447" height="252" alt="image" src="https://github.com/user-attachments/assets/f23b5b03-7d7e-4d8c-bfcd-b1edb7134322" />
+<img width="1626" height="254" alt="image" src="https://github.com/user-attachments/assets/a1f09187-6531-4731-bd24-47ca2611f2a5" />
 
 
 
