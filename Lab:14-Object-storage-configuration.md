@@ -30,7 +30,20 @@
 
 # How to create Lifecycle policy rules
 
+
 <img width="1866" height="521" alt="image" src="https://github.com/user-attachments/assets/15d330d4-ac65-4da8-8f26-972fc989fda4" />
+
+
+**With Auto Tier Enable view:**
+<img width="1412" height="496" alt="image" src="https://github.com/user-attachments/assets/485f081d-bbce-4698-82ff-f8f5448bbeae" />
+
+<img width="1205" height="455" alt="image" src="https://github.com/user-attachments/assets/622aaabc-f681-4877-a9c3-38aa399886ff" />
+
+
+**Without Auto Tier Enable view:**
+<img width="1427" height="497" alt="image" src="https://github.com/user-attachments/assets/a139bfc4-c8d4-479e-9dca-64ccb7f656e0" />
+<img width="902" height="525" alt="image" src="https://github.com/user-attachments/assets/d390d15a-b348-4671-aafc-9a835c59858f" />
+
 
 <img width="1397" height="705" alt="image" src="https://github.com/user-attachments/assets/61e8b992-d125-4272-a9c8-fcaa04602a96" />
 
@@ -47,17 +60,5 @@
 <img width="1447" height="252" alt="image" src="https://github.com/user-attachments/assets/f23b5b03-7d7e-4d8c-bfcd-b1edb7134322" />
 
 
-# How to create Lifecycle policy rules
 
-
-<img width="1522" height="423" alt="image" src="https://github.com/user-attachments/assets/86010523-39ca-408c-bc90-2d4a8e250cb0" />
-
-**With Auto Tier Enable view:**
-<img width="1412" height="496" alt="image" src="https://github.com/user-attachments/assets/485f081d-bbce-4698-82ff-f8f5448bbeae" />
-
-<img width="1205" height="455" alt="image" src="https://github.com/user-attachments/assets/622aaabc-f681-4877-a9c3-38aa399886ff" />
-
-
-**Without Auto Tier Enable view:**
-<img width="1427" height="497" alt="image" src="https://github.com/user-attachments/assets/a139bfc4-c8d4-479e-9dca-64ccb7f656e0" />
 
