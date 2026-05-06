@@ -38,6 +38,10 @@
 
 <img width="1866" height="521" alt="image" src="https://github.com/user-attachments/assets/15d330d4-ac65-4da8-8f26-972fc989fda4" />
 
+<img width="1226" height="661" alt="image" src="https://github.com/user-attachments/assets/8ad6f0dc-128a-496a-aac7-c8c1ca982adb" />
+
+<img width="1626" height="254" alt="image" src="https://github.com/user-attachments/assets/a1f09187-6531-4731-bd24-47ca2611f2a5" />
+
 
 **With Auto Tier Enable view:**
 <img width="1412" height="496" alt="image" src="https://github.com/user-attachments/assets/485f081d-bbce-4698-82ff-f8f5448bbeae" />
@@ -59,9 +63,6 @@
 <img width="1437" height="405" alt="image" src="https://github.com/user-attachments/assets/44c0d631-5466-4dc6-af57-b58fa5ab4ff5" />
 
 
-<img width="1226" height="661" alt="image" src="https://github.com/user-attachments/assets/8ad6f0dc-128a-496a-aac7-c8c1ca982adb" />
-
-<img width="1626" height="254" alt="image" src="https://github.com/user-attachments/assets/a1f09187-6531-4731-bd24-47ca2611f2a5" />
 
 
 
