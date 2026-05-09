@@ -57,7 +57,27 @@ Connection stablished now we can share the file.
 
 
 
-Add API key to user in console:
+
+
+
+<img width="503" height="53" alt="image" src="https://github.com/user-attachments/assets/7e40c53b-11c4-4026-9db5-74f8e724547b" />
+
+**User OCI details:**
+
+<img width="1919" height="813" alt="image" src="https://github.com/user-attachments/assets/17e735c1-7617-49ce-b5dc-6dfa7b305c28" />
+
+<img width="1091" height="783" alt="image" src="https://github.com/user-attachments/assets/fcd87eb4-1e62-4421-a366-d146284cc33e" />
+
+
+
+<img width="1918" height="436" alt="image" src="https://github.com/user-attachments/assets/456e05b9-c8da-4c0e-b21a-50845547706b" />
+
+<img width="1567" height="339" alt="image" src="https://github.com/user-attachments/assets/055d6897-176f-4541-abc1-37a0aa88da08" />
+
+**Add API key to user in console:**
+
+<img width="1745" height="597" alt="image" src="https://github.com/user-attachments/assets/99157622-7064-4a66-b575-77aafdb6c6c4" />
+
 <img width="941" height="725" alt="image" src="https://github.com/user-attachments/assets/4cc3d2c5-c093-4867-8f1f-2b5ae0bd2e22" />
 <img width="1248" height="310" alt="image" src="https://github.com/user-attachments/assets/ac9eb010-273b-472c-8918-d2e9bf8758aa" />
 <img width="1113" height="563" alt="image" src="https://github.com/user-attachments/assets/779a30a0-f495-4c2a-9163-396e41c02750" />
@@ -89,37 +109,6 @@ Getting Error while sending .tar file to Object bucket (TK_Bucket1)
 
 
 
-Copy location where Config file will store
 
-User OCI details:
-<img width="1919" height="813" alt="image" src="https://github.com/user-attachments/assets/17e735c1-7617-49ce-b5dc-6dfa7b305c28" />
-
-<img width="1091" height="783" alt="image" src="https://github.com/user-attachments/assets/fcd87eb4-1e62-4421-a366-d146284cc33e" />
-
-
-Tanet OCID
-<img width="503" height="53" alt="image" src="https://github.com/user-attachments/assets/7e40c53b-11c4-4026-9db5-74f8e724547b" />
-
-<img width="1918" height="436" alt="image" src="https://github.com/user-attachments/assets/456e05b9-c8da-4c0e-b21a-50845547706b" />
-
-<img width="1567" height="339" alt="image" src="https://github.com/user-attachments/assets/055d6897-176f-4541-abc1-37a0aa88da08" />
-
-
-
-
-
-
-
-Adding Key to user console in OCI:
-<img width="1745" height="597" alt="image" src="https://github.com/user-attachments/assets/99157622-7064-4a66-b575-77aafdb6c6c4" />
-<img width="1078" height="652" alt="image" src="https://github.com/user-attachments/assets/fea30469-2a44-49d9-b017-d450f12f24cc" />
-<img width="1385" height="635" alt="image" src="https://github.com/user-attachments/assets/a9ebd292-597c-45ec-8e96-c8425eb496b5" />
-
-
-Config file that has been created by Linux terminal:
-<img width="1892" height="792" alt="image" src="https://github.com/user-attachments/assets/4c10265e-f59f-4b4a-8e83-f5e4b85e21cc" />
-
-
-Bucket is connect to Linux terminal, now will share one file to bucket by CLI:
 
 
