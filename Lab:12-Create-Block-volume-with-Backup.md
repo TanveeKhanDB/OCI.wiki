@@ -175,7 +175,7 @@ Run below command to verify existing volume in server
 <img width="765" height="447" alt="image" src="https://github.com/user-attachments/assets/46506969-9ca4-4d0c-a37a-15c060404598" />
 
 
-Atthing instance wiht out Block Volume:
+Attaching instance wiht Block Volume:
 
 <img width="1906" height="870" alt="image" src="https://github.com/user-attachments/assets/2c6fd86f-111f-4449-8f1d-452b7f552acf" />
 
