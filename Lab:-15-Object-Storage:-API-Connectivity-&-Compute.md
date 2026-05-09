@@ -30,6 +30,45 @@ Proive right to Linux machine to behave like user (you) by provide below details
 Connection stablished now we can share the file.
 
 
+***
+
+**Create a Scritp dir under which .tar file which will save to object bucket.
+
+ `tar -cvf scripts05052026.tar scripts`
+
+<img width="522" height="252" alt="image" src="https://github.com/user-attachments/assets/5b849d27-19e9-4672-9db3-dbed7663471f" />
+
+
+**Already installed all the required python library:**
+
+`sudo dnf install python3`
+
+`sudo dnf install python3-pip`
+
+`python3 -m pip install oci-cli --upgrade`
+
+
+
+<img width="1890" height="467" alt="image" src="https://github.com/user-attachments/assets/16c9ff0c-0b91-4ba1-8542-4596c44daa3e" />
+
+<img width="1915" height="668" alt="image" src="https://github.com/user-attachments/assets/0a4f69ce-e27b-4673-aff5-393eadc52fc6" />
+<img width="1909" height="980" alt="image" src="https://github.com/user-attachments/assets/ed97cb3f-8ae9-417d-a80c-9ad3f6385760" />
+
+
+
+
+Add API key to user in console:
+<img width="941" height="725" alt="image" src="https://github.com/user-attachments/assets/4cc3d2c5-c093-4867-8f1f-2b5ae0bd2e22" />
+<img width="1248" height="310" alt="image" src="https://github.com/user-attachments/assets/ac9eb010-273b-472c-8918-d2e9bf8758aa" />
+<img width="1113" height="563" alt="image" src="https://github.com/user-attachments/assets/779a30a0-f495-4c2a-9163-396e41c02750" />
+
+
+
+
+Confiq file inside OCI:
+<img width="1633" height="226" alt="image" src="https://github.com/user-attachments/assets/c2556005-ea4e-41f9-81e9-9d1602ca8b65" />
+
+<img width="1247" height="403" alt="image" src="https://github.com/user-attachments/assets/145ecbed-ceee-4537-b644-7acc2c018a14" />
 
 
 
@@ -38,6 +77,14 @@ Connection stablished now we can share the file.
 
 
 
+
+
+
+
+Getting Error while sending .tar file to Object bucket (TK_Bucket1)
+
+`oci os object put -bn TK_bucket1 --file scripts06052026.tar`
+<img width="1891" height="197" alt="image" src="https://github.com/user-attachments/assets/27abf34b-5834-4265-a9c6-0ae9a03837df" />
 
 
 
