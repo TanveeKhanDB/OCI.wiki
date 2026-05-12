@@ -64,15 +64,12 @@
 Will create the First folder under which will create excel.txt file
 
 
+Open the home folder 
+`cd~`
 
 
-<img width="862" height="661" alt="image" src="https://github.com/user-attachments/assets/9709a277-50e7-4843-b897-d0888ab521b3" />
-<img width="736" height="28" alt="image" src="https://github.com/user-attachments/assets/66e327ef-437b-45db-8de8-fd33cd5186be" />
 
 
-<img width="816" height="181" alt="image" src="https://github.com/user-attachments/assets/30f765b6-c15f-45fd-86db-bc3f43bdbe51" />
-
-<img width="752" height="190" alt="image" src="https://github.com/user-attachments/assets/4b6cfcc0-1dfb-43cc-a39a-8e4756845be0" />
 
 
 
