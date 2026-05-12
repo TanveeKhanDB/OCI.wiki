@@ -61,16 +61,29 @@
 
 
 
-Will create the First folder under which will create excel.txt file
+**Will create the First folder under which will create excel.txt file**
 
 
-Open the home folder 
+**Open the home folder **
 `cd~`
 
+<img width="1883" height="753" alt="image" src="https://github.com/user-attachments/assets/93e724e2-efc2-4b39-a619-b545b9299b61" />
+<img width="1041" height="302" alt="image" src="https://github.com/user-attachments/assets/6cb9c8fa-cd3d-4d0f-aa7a-19f1e76217e8" />
 
 
 
 
+<img width="983" height="743" alt="image" src="https://github.com/user-attachments/assets/3141da4e-549a-4443-934e-e1e4e10de095" />
+
+
+
+<img width="737" height="292" alt="image" src="https://github.com/user-attachments/assets/ce09fb7b-5cb3-4959-9628-2f2711360e9a" />
+
+
+
+<img width="672" height="180" alt="image" src="https://github.com/user-attachments/assets/c1d1cea7-6f6e-45f6-a0b8-2ba18e30c1a1" />
+
+<img width="1085" height="306" alt="image" src="https://github.com/user-attachments/assets/deace9ef-ba04-4182-aaf1-34265eabc408" />
 
 
 
