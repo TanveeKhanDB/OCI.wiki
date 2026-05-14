@@ -79,21 +79,16 @@ Connection stablished now we can share the file.
 <img width="1745" height="597" alt="image" src="https://github.com/user-attachments/assets/99157622-7064-4a66-b575-77aafdb6c6c4" />
 
 <img width="941" height="725" alt="image" src="https://github.com/user-attachments/assets/4cc3d2c5-c093-4867-8f1f-2b5ae0bd2e22" />
-<img width="1248" height="310" alt="image" src="https://github.com/user-attachments/assets/ac9eb010-273b-472c-8918-d2e9bf8758aa" />
-<img width="1113" height="563" alt="image" src="https://github.com/user-attachments/assets/779a30a0-f495-4c2a-9163-396e41c02750" />
+<img width="1575" height="683" alt="image" src="https://github.com/user-attachments/assets/84922849-ffe1-4d64-95e1-9773fce96b1d" />
+
+<img width="1398" height="372" alt="image" src="https://github.com/user-attachments/assets/de137d39-c4f3-43e8-a30a-96bd71d8d9bd" />
 
 
 
+**Confiq file inside OCI Vs CLI:**
 
-Confiq file inside OCI:
-<img width="1633" height="226" alt="image" src="https://github.com/user-attachments/assets/c2556005-ea4e-41f9-81e9-9d1602ca8b65" />
-
-<img width="1247" height="403" alt="image" src="https://github.com/user-attachments/assets/145ecbed-ceee-4537-b644-7acc2c018a14" />
-
-
-
-
-
+<img width="1057" height="397" alt="image" src="https://github.com/user-attachments/assets/25d8e47f-d922-4204-8017-9d41d90482df" />
+<img width="1756" height="247" alt="image" src="https://github.com/user-attachments/assets/4ceb5b67-1a52-457a-b7bb-dc560959926a" />
 
 
 
@@ -101,12 +96,18 @@ Confiq file inside OCI:
 
 
 
-Getting Error while sending .tar file to Object bucket (TK_Bucket1)
-
-`oci os object put -bn TK_bucket1 --file scripts06052026.tar`
-<img width="1891" height="197" alt="image" src="https://github.com/user-attachments/assets/27abf34b-5834-4265-a9c6-0ae9a03837df" />
 
 
+
+
+
+
+**Send file to object store via CLI**
+
+`oci os object put -bn TK_bucket1 --file scripts01012024.tar`
+
+
+<img width="1493" height="650" alt="image" src="https://github.com/user-attachments/assets/beed369e-9eec-4eed-8286-60409d3a52c3" />
 
 
 
