@@ -1,5 +1,17 @@
 # Troubleshooting with Firewall:
 
+
+<img width="603" height="167" alt="image" src="https://github.com/user-attachments/assets/963e84f4-6223-46b9-9452-fc1e28d6bf51" />
+
+***
+
+<img width="583" height="628" alt="image" src="https://github.com/user-attachments/assets/b3b39374-7c6a-40b9-aa8f-a9fe04d3d38b" />
+
+***
+
+
+
+
 **How to check Firewall in OCI:**
 
 <img width="820" height="602" alt="image" src="https://github.com/user-attachments/assets/8b0aecc0-4b7b-48f1-99c7-ea1e43869275" />
