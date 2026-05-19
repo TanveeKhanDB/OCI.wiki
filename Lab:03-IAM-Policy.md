@@ -41,6 +41,12 @@ Policy:
 
 
 ***
+****Conceptual View****
+
+<img width="1911" height="222" alt="image" src="https://github.com/user-attachments/assets/698820a8-942d-4618-9a18-ea86f374ce40" />
+
+***
+
 
 ## **🔑 Common Actions in OCI Policies**
 
@@ -107,3 +113,4 @@ Only in HR system (Compartment)
 ***
 
 👉 IAM Policy = Rule that controls who can access what resources in OCI and how> 
+***
