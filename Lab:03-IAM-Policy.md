@@ -1,5 +1,5 @@
 # IAM Policy
-**Definition: An IAM Policy is a set of rules that define WHAT users/groups can DO with WHICH resources.**
+**Definition: Identity and Access Managment Policy is a set of rules that define WHAT users/groups can DO with WHICH resources.**
 **Ultimately It is the "bridge" that connects the Who (Group) to the What (Verb/Resource) and the Where (Compartment).**
 
 **It connects:**
