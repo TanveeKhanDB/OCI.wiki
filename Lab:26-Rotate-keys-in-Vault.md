@@ -35,6 +35,6 @@ If an old key is:`Stolen`,`Exposed`,`Compromised` then attackers may access encr
 <img width="1897" height="741" alt="image" src="https://github.com/user-attachments/assets/17ff6938-b217-4e54-958c-6c907fdab6ac" />
 <img width="1522" height="810" alt="image" src="https://github.com/user-attachments/assets/3a3d5683-9d81-4b44-b603-45acd067b907" />
 <img width="670" height="268" alt="image" src="https://github.com/user-attachments/assets/967f9854-3433-41d8-96ae-46fd57ca7898" />
-<img width="1837" height="660" alt="image" src="https://github.com/user-attachments/assets/217011af-037a-4661-8994-48707344ba4c" />
+<img width="1885" height="738" alt="image" src="https://github.com/user-attachments/assets/ab3ca8dd-cea3-4d1a-8eb3-1642eb2548b4" />
 
-
+**Note: Key rotation should be in the same Key vault else will lose the data.**
