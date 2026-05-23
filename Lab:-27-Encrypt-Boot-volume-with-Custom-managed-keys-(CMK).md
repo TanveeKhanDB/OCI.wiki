@@ -39,3 +39,7 @@
 
 <img width="1796" height="750" alt="image" src="https://github.com/user-attachments/assets/0d7b8476-04ed-4c6e-9df5-4ffbd5f4703d" />
 
+<img width="1127" height="852" alt="image" src="https://github.com/user-attachments/assets/e94ec7cb-7f48-4de4-a991-1a885b1baaa2" />
+
+Its changed to oracle manage key to Custome manage key
+
