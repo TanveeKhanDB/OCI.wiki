@@ -108,13 +108,31 @@ This gives very high security.
 
 
 ***
-# Steps to create Vault and Key in OCI
+# Steps to create Vault in OCI
 
 <img width="1765" height="823" alt="image" src="https://github.com/user-attachments/assets/f86538b8-6a27-488b-aef1-9de2cb56ea11" />
 
 <img width="1775" height="507" alt="image" src="https://github.com/user-attachments/assets/676dd794-afca-419e-bf46-fc64915b0f20" />
-<img width="1861" height="782" alt="image" src="https://github.com/user-attachments/assets/45aaaad2-1d1a-48ed-b9b8-a200b60bee90" />
-<img width="1776" height="697" alt="image" src="https://github.com/user-attachments/assets/a78f85b1-f94d-4b02-87ed-083eb9494a4a" />
-<img width="1875" height="562" alt="image" src="https://github.com/user-attachments/assets/a9d5ed33-29c8-4709-8f21-3f91d878d30f" />
 
+<img width="1878" height="767" alt="image" src="https://github.com/user-attachments/assets/d1116fe6-d878-4407-85a1-9835cc2b20dc" />
+
+<img width="1845" height="616" alt="image" src="https://github.com/user-attachments/assets/24e5e3d0-9cbc-4c1f-b034-9628803bccb9" />
+
+
+# Steps to create Key in OCI
+<img width="1811" height="692" alt="image" src="https://github.com/user-attachments/assets/d012d42e-e248-4aff-a4f9-5f1c31adb5b5" />
+
+
+**Protection mode:**
+
+<img width="917" height="205" alt="image" src="https://github.com/user-attachments/assets/9f6499a3-f73c-4738-9ef1-34d6e50e048b" />
+
+
+
+
+
+
+**Key Shape type**
+
+<img width="1445" height="351" alt="image" src="https://github.com/user-attachments/assets/2f514f97-b207-48f0-a55f-be31a1029456" />
 
