@@ -36,9 +36,9 @@ Boot Volumes
 
 ***
 # 2. Encryption in Transit
-Meaning
 
-Data is encrypted while moving between:
+`Data is encrypted while moving between:`
+
 
 User ↔ OCI
 Application ↔ Database
@@ -46,6 +46,38 @@ Server ↔ Server
 
 This prevents hackers from reading intercepted network traffic.
 
+**Example**
+
+When you open a secure website:
+
+HTTPS/TLS encrypts the communication
+Nobody in the middle can read your password/data
 
 
+**Important Points**
+Protects moving/network data
+Uses TLS/SSL protocols
+Prevents man-in-the-middle attacks
+Important for APIs and internet communication
+
+***
+
+
+
+
+**Encryption in Transit Examples in OCI**
+
+<img width="547" height="717" alt="image" src="https://github.com/user-attachments/assets/d44c3a66-8372-45dd-a738-541716ff8963" />
+
+***
+
+
+# Real-Life Analogy
+
+`At Rest = Locking documents inside a locker`
+
+`In Transit = Sending documents in a sealed armored vehicle`
+
+# Overall Comparison of Encryption at Rest vs In Transit
+<img width="688" height="685" alt="image" src="https://github.com/user-attachments/assets/5281bfec-48e4-44b9-b5a6-275d1fd72b9a" />
 
