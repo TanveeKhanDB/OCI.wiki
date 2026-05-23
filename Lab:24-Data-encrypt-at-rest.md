@@ -72,7 +72,7 @@ Important for APIs and internet communication
 ***
 
 
-# Real-Life Analogy
+**Real-Life Analogy**
 
 `At Rest = Locking documents inside a locker`
 
