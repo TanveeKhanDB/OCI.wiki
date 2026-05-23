@@ -125,14 +125,29 @@ This gives very high security.
 
 **Protection mode:**
 
+
 <img width="917" height="205" alt="image" src="https://github.com/user-attachments/assets/9f6499a3-f73c-4738-9ef1-34d6e50e048b" />
 
 
+`HSM MODE = Hardware Security Module (Physical device protects keys)`
+
+`SOFTWARE MODE = Software-based protection (Server software protects keys)`
+
+
+**Note:Both encrypt your data, but different security levels.**
 
 
 
 
-**Key Shape type**
+
+## **Key Shape type**
+
+`KEY SHAPE = Blueprint of encryption key`
 
 <img width="1445" height="351" alt="image" src="https://github.com/user-attachments/assets/2f514f97-b207-48f0-a55f-be31a1029456" />
+<img width="473" height="537" alt="image" src="https://github.com/user-attachments/assets/88992705-f67f-4d34-92bb-a77bee529ecb" />
 
+
+<img width="1890" height="858" alt="image" src="https://github.com/user-attachments/assets/5543e94d-0920-42e3-9a02-360de29c650b" />
+
+<img width="1635" height="718" alt="image" src="https://github.com/user-attachments/assets/719b3b9d-40d5-4b93-a7f5-2c0ed20793fb" />
