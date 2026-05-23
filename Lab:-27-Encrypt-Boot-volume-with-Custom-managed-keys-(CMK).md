@@ -9,15 +9,10 @@
 * Ability to revoke access by disabling keys
 * Audit key usage
 
-**Encryption of boot volume can be done in two way.**
-
-`At the creation of boot volume`
-
-`After creation of boot volume`
 
 
 ***
-# Steps to perform Boot volume with CMK in OCI.
+# Steps to perfrom Encryption of Boot volume with Custom managed keys in OCI.
 
 <img width="1840" height="701" alt="image" src="https://github.com/user-attachments/assets/6b2f91fd-5893-468d-823f-3f59b0044b5c" />
 
