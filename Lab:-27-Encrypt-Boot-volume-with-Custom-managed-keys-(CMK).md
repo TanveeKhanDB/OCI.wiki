@@ -1,6 +1,6 @@
 # Encrypt Boot volume with Custom managed keys
 
-“Encrypt boot volume with customer-managed keys” means the operating system disk (boot volume) of a virtual machine or server is encrypted using encryption keys that we can control, instead of keys fully managed by the cloud provider.
+**It means the operating system disk (boot volume) of a virtual machine or server is encrypted using encryption keys that we can control, instead of keys fully managed by the cloud provider.**
 
 **Usage:**
 
