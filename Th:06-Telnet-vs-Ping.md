@@ -38,3 +38,6 @@ Purpose: Check if specific PORT is OPEN and ACCESSIBLE
 
 
 `telnet google.com 80`
+
+**Overall Comparison:**
+<img width="883" height="337" alt="image" src="https://github.com/user-attachments/assets/52823a05-1a51-45fb-9f93-460b0d6e26dc" />
