@@ -104,5 +104,24 @@ Example
 
 <img width="957" height="577" alt="image" src="https://github.com/user-attachments/assets/fe977254-c86b-4617-8483-ec575073baef" />
 
+***
 
+# Steps to create Tag in OCI.
+
+<img width="1783" height="785" alt="image" src="https://github.com/user-attachments/assets/b82c8259-5a3b-49b2-9001-85ee62162d6e" />
+
+**Always create Tag to the upper level (Root) so that its child can also use this.**
+
+
+<img width="1613" height="673" alt="image" src="https://github.com/user-attachments/assets/ded7201b-6099-40b6-b3fa-d0397f596d46" />
+
+**Namespace should be same or matching to Oragnization not application level.**
+
+<img width="1882" height="796" alt="image" src="https://github.com/user-attachments/assets/c5d94538-89e8-4668-8115-5a9de3079bf2" />
+
+<img width="1846" height="436" alt="image" src="https://github.com/user-attachments/assets/a1477bd5-6fb6-4123-8afe-09861e69b352" />
+
+**Assigning Keys and values to specific tag namespace.**
+
+<img width="1917" height="753" alt="image" src="https://github.com/user-attachments/assets/c7782759-15a8-4a7f-8be4-204776a9fdec" />
 
