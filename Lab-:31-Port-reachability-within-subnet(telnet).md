@@ -55,4 +55,16 @@ Telnet is a network utility/tool used to test connectivity between systems over 
 
 **Checking google.com with telnet command:**
 
-<img width="1028" height="161" alt="image" src="https://github.com/user-attachments/assets/8acd07d3-394c-4d3f-a7fd-1bf5d1125f8b" />
+`Not working as Egress is not updated:`
+<img width="1141" height="216" alt="image" src="https://github.com/user-attachments/assets/f7054859-d19d-400a-aabb-54fb4b24e25e" />
+
+**Trying after updateing Egress rule for Telnet for all port**
+<img width="1776" height="767" alt="image" src="https://github.com/user-attachments/assets/b89d81e7-ca27-4af6-93a4-0d7ca5a4d954" />
+<img width="1657" height="685" alt="image" src="https://github.com/user-attachments/assets/053a3e34-0b0b-4bb9-8f0d-93ee35fd23d5" />
+<img width="1675" height="562" alt="image" src="https://github.com/user-attachments/assets/4181fe7c-d4f9-4c60-a193-2491b01cf1ca" />
+
+
+<img width="1186" height="436" alt="image" src="https://github.com/user-attachments/assets/52968247-c19d-4a37-b9b2-47d8993bc6e8" />
+
+<img width="1717" height="961" alt="image" src="https://github.com/user-attachments/assets/3464a573-4fba-4612-89e0-0cb743050d39" />
+
