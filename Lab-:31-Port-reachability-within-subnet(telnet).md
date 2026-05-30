@@ -63,5 +63,9 @@ Telnet is a network utility/tool used to test connectivity between systems over 
 <img width="1657" height="685" alt="image" src="https://github.com/user-attachments/assets/053a3e34-0b0b-4bb9-8f0d-93ee35fd23d5" />
 <img width="1675" height="562" alt="image" src="https://github.com/user-attachments/assets/4181fe7c-d4f9-4c60-a193-2491b01cf1ca" />
 
-<img width="1717" height="961" alt="image" src="https://github.com/user-attachments/assets/3464a573-4fba-4612-89e0-0cb743050d39" />
+<img width="1313" height="818" alt="image" src="https://github.com/user-attachments/assets/fe4f6165-08b9-487f-88a7-7ea2997d62cd" />
+
+
+**Connect to google.com succesfully:**
+<img width="1136" height="117" alt="image" src="https://github.com/user-attachments/assets/582d1a1f-f1e5-4d85-978d-ac10eda6327e" />
 
