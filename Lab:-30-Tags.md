@@ -125,3 +125,24 @@ Example
 
 <img width="1917" height="753" alt="image" src="https://github.com/user-attachments/assets/c7782759-15a8-4a7f-8be4-204776a9fdec" />
 
+
+***
+
+
+
+<img width="1862" height="777" alt="image" src="https://github.com/user-attachments/assets/cf5ba885-fb4d-4eaf-bebc-39b697277870" />
+
+<img width="1902" height="782" alt="image" src="https://github.com/user-attachments/assets/f6ab69dd-095e-4c94-b304-810b3c9cc177" />
+
+
+***
+
+<img width="1883" height="788" alt="image" src="https://github.com/user-attachments/assets/6337b224-600c-4a46-8f5a-2a714edb5a50" />
+
+
+
+
+
+
+**Assinging tag while creating Block volume in OCI.**
+
