@@ -6,11 +6,11 @@ Tagging in OCI is a metadata system that allows you to organize, categorize, and
 
 `A tag = key + value pair`
 
-**Tag** `Environment`: Production
+`Environment`: Production
 
-**Key** `Owner`: DevOpsTeam
+`Owner`: DevOpsTeam
 
-**Value** `Project`: BankingApp
+`Project`: BankingApp
 
 **Relation of Namespace, Keys and values:**
 
