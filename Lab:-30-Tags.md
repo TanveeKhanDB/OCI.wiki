@@ -31,9 +31,11 @@ Tagging in OCI is a metadata system that allows you to organize, categorize, and
 
 **There are mainly three types of tag**
 
+`Defined Tag →` Company standard label
+
 `Free-form Tag →` Easy custom label
 
-`Defined Tag →` Company standard label
+
 
 `System Tag →` OCI automatic label
 
