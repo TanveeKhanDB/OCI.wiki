@@ -1,4 +1,4 @@
-## If there are two instance created within same subnet they can communicate via private ip instead the public on as they will not need interet.
+## If there are two instance created within same subnet they can communicate via private ip instead the public on as they will not need internet.
 
 In this lab will see how two instance withnin same subnet will communicate.
 
