@@ -48,8 +48,14 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 
 
+***
+
 **Source instance:** 
 
+
+
+
+<img width="601" height="38" alt="image" src="https://github.com/user-attachments/assets/cd9844d3-7438-450d-9c46-9ed1998d8df2" />
 
 
 
