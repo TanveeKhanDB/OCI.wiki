@@ -41,6 +41,11 @@ Its a User-defined firewall rules for better security and network control in OCI
 ## If there are two instance created within same subnet they can communicate via private ip instead the public on as they will not need internet.
 
 In this lab will see how two instance withnin same subnet will communicate.
+ 
+## Conceptual view of this lab:
+<img width="882" height="470" alt="image" src="https://github.com/user-attachments/assets/90d9e507-59e0-4ca3-ae45-58f380975b92" />
+
+
 
 
 **Source instance:** 
@@ -67,11 +72,10 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 <img width="818" height="521" alt="image" src="https://github.com/user-attachments/assets/61ed2f6f-6179-4c49-9949-a125b65ad1da" />
 
+`As security list does not have any ingress rule for my laptop hence login fail will try to login after adding my machine IP into the SL of Bastioan_source_server.`
 
 
 
-
-**As security list does not have any ingress rule for my laptop hence login fail will try to login after adding my machine IP into the SL of Bastioan_source_server **
 
 
 <img width="1878" height="785" alt="image" src="https://github.com/user-attachments/assets/67097512-3239-4d51-8b55-ece4a183a6cf" />
