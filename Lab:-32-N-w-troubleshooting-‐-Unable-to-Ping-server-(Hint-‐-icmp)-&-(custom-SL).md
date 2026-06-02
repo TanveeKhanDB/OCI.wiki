@@ -62,7 +62,7 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 **Step in OCI**
 
-**login to the Bastioan_source_server via putty:**
+**login to the Bastioan_source_server from my laptop via putty:**
 
 
 <img width="818" height="521" alt="image" src="https://github.com/user-attachments/assets/61ed2f6f-6179-4c49-9949-a125b65ad1da" />
@@ -70,7 +70,9 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 
 
+
 **As security list does not have any ingress rule for my laptop hence login fail will try to login after adding my machine IP into the SL of Bastioan_source_server **
+
 
 <img width="1878" height="785" alt="image" src="https://github.com/user-attachments/assets/67097512-3239-4d51-8b55-ece4a183a6cf" />
 
