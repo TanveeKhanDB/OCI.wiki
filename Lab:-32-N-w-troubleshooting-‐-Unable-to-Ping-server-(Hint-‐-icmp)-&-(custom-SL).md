@@ -112,6 +112,7 @@ In this lab will see how two instance withnin same subnet will communicate.
 <img width="1347" height="1013" alt="image" src="https://github.com/user-attachments/assets/e453b6c9-c3db-42b5-92df-5db861cab593" />
 
 
+**Now will try to perform telenet from Bastioan_source_server to Bastioan_destination_server**
 
 
 ***
