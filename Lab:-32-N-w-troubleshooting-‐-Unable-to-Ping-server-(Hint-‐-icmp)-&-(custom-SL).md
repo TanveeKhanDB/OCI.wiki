@@ -44,15 +44,14 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 **Source instance:** 
 
-<img width="567" height="93" alt="image" src="https://github.com/user-attachments/assets/99b7b57f-6ffb-4b52-852e-1ff79c9c465f" />
 
 
 
 ***
 
 **Destination instance:**
+<img width="618" height="197" alt="image" src="https://github.com/user-attachments/assets/80ec87d7-d464-446e-8555-2627447977a7" />
 
-<img width="593" height="102" alt="image" src="https://github.com/user-attachments/assets/d4a60d31-9de1-4c62-beee-cfa5a648de01" />
 
 
 ***
@@ -60,7 +59,52 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 **Step in OCI**
 
-<img width="967" height="85" alt="image" src="https://github.com/user-attachments/assets/7337380d-938a-499b-8d9f-6affabb3c136" />
+**login to the Bastioan_source_server via putty:**
 
 
-<img width="1300" height="660" alt="image" src="https://github.com/user-attachments/assets/4f3ef2dd-2b5b-4840-b7c5-bc2a4e1f3566" />
+<img width="818" height="521" alt="image" src="https://github.com/user-attachments/assets/61ed2f6f-6179-4c49-9949-a125b65ad1da" />
+
+
+
+
+**As security list does not have any ingress rule for my laptop hence login fail will try to login after adding my machine IP into the SL of Bastioan_source_server **
+
+<img width="1878" height="785" alt="image" src="https://github.com/user-attachments/assets/67097512-3239-4d51-8b55-ece4a183a6cf" />
+
+**Sucessfully login:**
+
+<img width="672" height="197" alt="image" src="https://github.com/user-attachments/assets/4e5c4ade-f8c1-4576-9b0e-70dae4a16130" />
+
+
+**Try to ping google.com however its not working hence will udpate the egress rule in our custom SL.**
+
+<img width="1288" height="387" alt="image" src="https://github.com/user-attachments/assets/a876c98f-982a-4e17-959b-55cd4c9f75bf" />
+
+
+<img width="1865" height="828" alt="image" src="https://github.com/user-attachments/assets/c930e83f-017c-49fc-b7b0-2c4358d2a4bb" />
+
+<img width="1618" height="321" alt="image" src="https://github.com/user-attachments/assets/c8e6f5ea-c869-4854-bd72-77eeaa4adb52" />
+
+<img width="1493" height="797" alt="image" src="https://github.com/user-attachments/assets/191ad835-fd1c-44eb-b029-2c6d568caba3" />
+
+
+<img width="1292" height="347" alt="image" src="https://github.com/user-attachments/assets/15efb277-02b2-4b41-8b0b-1dad212b994b" />
+
+
+**Now will ping from Bastioan_source_server to Bastioan_Destination_Server via there private IP as both the instance is in same VCN however it will not work as private ip has not been assinged in custom SL**
+
+`Unable to ping`
+
+<img width="1051" height="277" alt="image" src="https://github.com/user-attachments/assets/2fa0aa76-e8d6-4418-8bcc-69290293b4fb" />
+
+
+<img width="1510" height="815" alt="image" src="https://github.com/user-attachments/assets/67d11e18-bea2-426d-8a16-bce9daddc5f9" />
+
+
+<img width="1347" height="1013" alt="image" src="https://github.com/user-attachments/assets/e453b6c9-c3db-42b5-92df-5db861cab593" />
+
+
+
+
+***
+
