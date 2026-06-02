@@ -21,6 +21,7 @@ Its a User-defined firewall rules for better security and network control in OCI
 <img width="1615" height="625" alt="image" src="https://github.com/user-attachments/assets/369e3318-e3b9-48bc-b580-39f243666b20" />
 
 **Will remove the default security list**
+<img width="1006" height="660" alt="image" src="https://github.com/user-attachments/assets/e4d98fe2-c0e9-479a-a880-e4a7dae98c15" />
 
 
 
@@ -50,6 +51,8 @@ In this lab will see how two instance withnin same subnet will communicate.
 ***
 
 **Destination instance:**
+
+
 <img width="618" height="197" alt="image" src="https://github.com/user-attachments/assets/80ec87d7-d464-446e-8555-2627447977a7" />
 
 
@@ -85,7 +88,6 @@ In this lab will see how two instance withnin same subnet will communicate.
 
 <img width="1618" height="321" alt="image" src="https://github.com/user-attachments/assets/c8e6f5ea-c869-4854-bd72-77eeaa4adb52" />
 
-<img width="1493" height="797" alt="image" src="https://github.com/user-attachments/assets/191ad835-fd1c-44eb-b029-2c6d568caba3" />
 
 
 <img width="1292" height="347" alt="image" src="https://github.com/user-attachments/assets/15efb277-02b2-4b41-8b0b-1dad212b994b" />
