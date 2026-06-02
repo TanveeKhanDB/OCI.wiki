@@ -8,18 +8,6 @@ Ping is a network utility command used to check whether a system/server/device i
 # Steps to test ping command in OCI.
 
 
-<img width="1887" height="827" alt="image" src="https://github.com/user-attachments/assets/0ff7afa5-c136-474e-b58a-8b6537a92512" />
-<img width="1872" height="672" alt="image" src="https://github.com/user-attachments/assets/06590e02-5d41-4aea-b652-1dac775433ef" />
-<img width="1877" height="797" alt="image" src="https://github.com/user-attachments/assets/fbb56a1e-3966-4a30-b0d4-bc6fefa13c7c" />
-<img width="1615" height="625" alt="image" src="https://github.com/user-attachments/assets/369e3318-e3b9-48bc-b580-39f243666b20" />
-
-**Will remove the default security list **
-
-
-
-**Newly created custome list has been attahced**
-
-<img width="1836" height="575" alt="image" src="https://github.com/user-attachments/assets/c551b4c1-82fd-46a3-9523-267aa84ec4a6" />
 
 **Trying to connect with this public Ip from putty**
 
