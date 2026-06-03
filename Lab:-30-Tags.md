@@ -146,3 +146,9 @@ Example
 
 **Assinging tag while creating Block volume in OCI.**
 
+***
+**Demo of tag attachment under custom RT:**
+
+
+<img width="1262" height="751" alt="image" src="https://github.com/user-attachments/assets/3aa8f572-2fc6-49e9-8de7-6ea3e3037a6c" />
+
