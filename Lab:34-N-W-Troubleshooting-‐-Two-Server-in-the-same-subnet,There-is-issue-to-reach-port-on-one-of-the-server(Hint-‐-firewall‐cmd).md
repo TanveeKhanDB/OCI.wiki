@@ -83,7 +83,7 @@ Its added successfully.
 
 ```telnet<Destination_Server_Private_IP>```
 
-<img width="1605" height="768" alt="image" src="https://github.com/user-attachments/assets/8c3303ba-f33c-4afd-9228-e24439ab2315" />
+<img width="1657" height="798" alt="image" src="https://github.com/user-attachments/assets/8a73e124-4259-4b47-8a3b-6e840c73bf92" />
 
 
 <img width="1232" height="238" alt="image" src="https://github.com/user-attachments/assets/dff5cfff-4ebd-4ae3-8a06-a843a70f3414" />
