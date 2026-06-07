@@ -6,9 +6,28 @@
 In that case will check below mentioned steps one by one and troubleshoot if any issue exits.
 
 1. Will check is there any planned outage from Oracle side or not if yes will ask client to wait for sometime.
-1. Will check SL
 1. Will check RT
+1. Will check SL
 1. Will check Firewall
+
+***
+
+**What is a Route Table?**
+
+A Route Table is a set of rules (routes) that determine where network traffic should be directed based on the destination IP address.
+
+`Key Characteristics`
+
+* Operates at: Subnet level
+* Based on: Destination IP CIDR and priority
+* Routes to: Internet Gateway, NAT Gateway, VPN, DRG, etc.
+* Longest prefix match: Most specific route is used
+* Default route: 0.0.0.0/0 (catch-all)
+
+
+<img width="741" height="445" alt="image" src="https://github.com/user-attachments/assets/b3110b48-0881-470a-a8f2-2a8d3dc203f2" />
+
+<img width="505" height="267" alt="image" src="https://github.com/user-attachments/assets/83c59d43-6c5f-45e7-aa56-eb705604d7a3" />
 
 
 
@@ -32,23 +51,6 @@ A Security List is a stateful firewall at the subnet/instance level that control
 
 
 
-
-**What is a Route Table?**
-
-A Route Table is a set of rules (routes) that determine where network traffic should be directed based on the destination IP address.
-
-`Key Characteristics`
-
-* Operates at: Subnet level
-* Based on: Destination IP CIDR and priority
-* Routes to: Internet Gateway, NAT Gateway, VPN, DRG, etc.
-* Longest prefix match: Most specific route is used
-* Default route: 0.0.0.0/0 (catch-all)
-
-
-<img width="741" height="445" alt="image" src="https://github.com/user-attachments/assets/b3110b48-0881-470a-a8f2-2a8d3dc203f2" />
-
-<img width="505" height="267" alt="image" src="https://github.com/user-attachments/assets/83c59d43-6c5f-45e7-aa56-eb705604d7a3" />
 
 
 ***
