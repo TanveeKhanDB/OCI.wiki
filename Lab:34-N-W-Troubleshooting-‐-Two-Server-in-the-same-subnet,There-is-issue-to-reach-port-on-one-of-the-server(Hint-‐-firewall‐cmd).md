@@ -22,7 +22,7 @@ There are two server Source_server & Destination_server in same subnet using the
 
 `ping <Destination_Server_Private_IP>`
 
-<img width="887" height="831" alt="image" src="https://github.com/user-attachments/assets/e04510e9-2e42-4705-bcad-c37a2946df5f" />
+<img width="1046" height="952" alt="image" src="https://github.com/user-attachments/assets/b241b415-1533-4564-83e6-94351f158651" />
 
 
 
