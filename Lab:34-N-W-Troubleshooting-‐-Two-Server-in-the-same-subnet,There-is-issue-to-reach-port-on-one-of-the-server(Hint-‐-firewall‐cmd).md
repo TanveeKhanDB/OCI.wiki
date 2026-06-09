@@ -7,17 +7,9 @@ There are two server Source_server & Destination_server in same subnet using the
 
 ***
 
-**Source Server:**
+**Instance details:**
 
-
-<img width="552" height="48" alt="image" src="https://github.com/user-attachments/assets/78ef5b48-61dc-438e-9398-ddbdfbdd4e91" />
-
-
-***
-
-**Destination Server:**
-
-<img width="533" height="45" alt="image" src="https://github.com/user-attachments/assets/8e3f2dee-c5f3-4d36-82b9-5dd2d589990d" />
+<img width="538" height="152" alt="image" src="https://github.com/user-attachments/assets/e3ac6b86-8e7d-4581-a5ea-8d760c7cc835" />
 
 
 ***
@@ -30,9 +22,9 @@ There are two server Source_server & Destination_server in same subnet using the
 
 `ping <Destination_Server_Private_IP>`
 
+<img width="887" height="831" alt="image" src="https://github.com/user-attachments/assets/e04510e9-2e42-4705-bcad-c37a2946df5f" />
 
 
-<img width="1486" height="502" alt="image" src="https://github.com/user-attachments/assets/6529f709-9445-49f6-b2b1-114351677a57" />
 
 
 3.**Checking port connectivity from Source_Server to Destiantion_Server**
@@ -41,7 +33,9 @@ There are two server Source_server & Destination_server in same subnet using the
 ```telnet <Destiantion_Server_Private_IP> <Port_Number>```
 
 Unable to connect
-<img width="1228" height="156" alt="image" src="https://github.com/user-attachments/assets/90982f8a-fb88-4b58-bdd3-2923c22961c3" />
+
+<img width="905" height="196" alt="image" src="https://github.com/user-attachments/assets/5efb1585-bfab-4862-bf79-cc69d4a8b071" />
+
 
 4.**Will check firewall at server level.**
 
@@ -83,7 +77,7 @@ Its added successfully.
 
 ```telnet<Destination_Server_Private_IP>```
 
-<img width="1657" height="798" alt="image" src="https://github.com/user-attachments/assets/8a73e124-4259-4b47-8a3b-6e840c73bf92" />
+<img width="1571" height="822" alt="image" src="https://github.com/user-attachments/assets/3f1174f8-3de3-41bf-a22f-6cfb1d74ce3e" />
 
 
-<img width="1232" height="238" alt="image" src="https://github.com/user-attachments/assets/dff5cfff-4ebd-4ae3-8a06-a843a70f3414" />
+<img width="1870" height="840" alt="image" src="https://github.com/user-attachments/assets/470c8528-5d8c-4a8d-b5b3-4ebe35f0d9cc" />
