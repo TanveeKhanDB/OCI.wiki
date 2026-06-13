@@ -2,6 +2,7 @@
 
 **In Oracle Cloud Infrastructure (OCI), a Custom Image is a snapshot of a configured virtual machine (Compute Instance) that you save and reuse to create new instances.**
 
+
 Example
 
 Suppose you have a server with:
@@ -37,6 +38,9 @@ Easily launch multiple identical servers for load balancing or high availability
 <img width="268" height="143" alt="image" src="https://github.com/user-attachments/assets/caa6b65c-7cea-400a-be89-b08582df61a8" />
 ***
 
+# What is hardened server in OCI
+
+A hardened server is a server that has been securely configured and optimized to reduce vulnerabilities and protect against unauthorized access or attacks. In OCI, hardening is commonly performed before creating a custom image so that all future instances inherit the same secure configuration.
 # **Step to create custom img for resuce in OCI:**
 
 
