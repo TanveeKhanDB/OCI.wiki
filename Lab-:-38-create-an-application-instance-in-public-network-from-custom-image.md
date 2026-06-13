@@ -69,4 +69,16 @@ Creating custome img from the existing instance via OCI Console:
 <img width="1857" height="857" alt="image" src="https://github.com/user-attachments/assets/88e3525d-c649-48d0-b59b-6692baf8ab0c" />
 
 <img width="1882" height="790" alt="image" src="https://github.com/user-attachments/assets/00f2a7a2-cc9d-4774-b0f5-e906b4e0f058" />
+<img width="1432" height="477" alt="image" src="https://github.com/user-attachments/assets/39ccdb4a-de81-4879-ac17-da489b6db6cd" />
+
 Note: While creating img insance will not be available for that moment later on it will back to online
+
+`Step:03` 
+Creating a new instance Derived_Server using the custom img:
+<img width="1891" height="806" alt="image" src="https://github.com/user-attachments/assets/bae3f9b0-beb4-4aa9-9cc9-9db29ecbf6c3" />
+
+<img width="1372" height="842" alt="image" src="https://github.com/user-attachments/assets/9599d8d8-e259-4e6e-b70f-27e3eabcb329" />
+<img width="712" height="497" alt="image" src="https://github.com/user-attachments/assets/ad88282e-8694-4335-aa44-bbc6ffcb8898" />
+
+
+<img width="1432" height="692" alt="image" src="https://github.com/user-attachments/assets/5b148ce8-76ae-4eef-b5f7-bb2edcdf9a4e" />
