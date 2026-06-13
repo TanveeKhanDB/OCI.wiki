@@ -35,3 +35,38 @@ Easily launch multiple identical servers for load balancing or high availability
 
 
 <img width="268" height="143" alt="image" src="https://github.com/user-attachments/assets/caa6b65c-7cea-400a-be89-b08582df61a8" />
+***
+
+# **Step to create custom img for resuce in OCI:**
+
+
+`Step:01`
+
+Prior to creating a custom image, ensure that all necessary applications, software packages, and system configurations are installed and properly set up on the source instance. This guarantees that any new instance launched from the custom image will have the same pre-configured environment, minimizing manual configuration efforts and ensuring consistency across all deployments.
+
+
+````sudo yum install -y curl zip telnet httpd````
+
+**It will install the req software in our existing instance (Master_Server)**
+
+<img width="1447" height="1015" alt="image" src="https://github.com/user-attachments/assets/9b35cc06-7c0d-490f-ae3f-22265da989ba" />
+<img width="1305" height="1017" alt="image" src="https://github.com/user-attachments/assets/b2a7ffc8-684c-4ab9-9bc6-f4a620d398cb" />
+
+
+**Verfiy the installed application:**
+
+```yum list installed httpd curl telnet unzip firewalld```
+
+**It will show all the insatalled packed in our existing instance.**
+
+<img width="1900" height="227" alt="image" src="https://github.com/user-attachments/assets/2dca82dc-5b28-4903-8914-04ffb5099c87" />
+
+`Step:02`
+
+Creating custome img from the existing instance via OCI Console:
+<img width="1866" height="502" alt="image" src="https://github.com/user-attachments/assets/bc6651d0-63b2-4bbf-a153-893e546a10a5" />
+
+<img width="1857" height="857" alt="image" src="https://github.com/user-attachments/assets/88e3525d-c649-48d0-b59b-6692baf8ab0c" />
+
+<img width="1882" height="790" alt="image" src="https://github.com/user-attachments/assets/00f2a7a2-cc9d-4774-b0f5-e906b4e0f058" />
+Note: While creating img insance will not be available for that moment later on it will back to online
