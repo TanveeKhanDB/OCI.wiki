@@ -81,4 +81,13 @@ Creating a new instance Derived_Server using the custom img:
 <img width="712" height="497" alt="image" src="https://github.com/user-attachments/assets/ad88282e-8694-4335-aa44-bbc6ffcb8898" />
 
 
-<img width="1432" height="692" alt="image" src="https://github.com/user-attachments/assets/5b148ce8-76ae-4eef-b5f7-bb2edcdf9a4e" />
+`Step:04` 
+Checing if all the pre install software packeg is availble in new (Derived_Server) 
+
+Login into Derived_Server via putty and run below command
+
+```yum list installed httpd curl telnet unzip firewalld```
+
+
+<img width="1746" height="608" alt="image" src="https://github.com/user-attachments/assets/f9e281e2-3460-4b91-98e3-c3f044d8af04" />
+Result: Both Master_Server and Derived_Server have same softeware package.
