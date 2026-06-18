@@ -26,4 +26,27 @@ All three steps working properly
 
 Step:4 Create one folder KEY in Jump server and store the dowloanded raw (.pem) key inside it.
 
+`mkdir KEY`
 
+Step:5 Get inside the KEY folder and Paste raw private key that is dowanloaded while creating instance and it should in .pem extention.
+
+<img width="902" height="725" alt="image" src="https://github.com/user-attachments/assets/1fa69915-0aec-4228-85ef-d805dbffaee0" />
+
+Step:06 Give the READ, WRITE permission to the KEY folder.
+
+`chmod <Req permission code> <Complete path of private key>`
+
+`chmod 600 /root/KEY/privatekey.pem`
+
+<img width="847" height="116" alt="image" src="https://github.com/user-attachments/assets/89c32188-0f5e-47b3-878b-3bd5294770fe" />
+
+
+Step :07 Now login from JUMP Server to App Server follow by below command:
+
+`ssh -i <Complete path of private key> opc@<Public IP add of Private Instance>`
+
+`ssh -i /root/KEY/privatekey.pem opc@10.0.1.35`
+
+<img width="1110" height="231" alt="image" src="https://github.com/user-attachments/assets/98a480fe-0913-4762-8f5a-27f46f83f1ef" />
+
+**Finally we have succesfully connect from JUMP Server to App Server.**
