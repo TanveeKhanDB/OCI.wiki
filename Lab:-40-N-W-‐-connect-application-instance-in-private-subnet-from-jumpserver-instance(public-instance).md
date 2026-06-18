@@ -2,6 +2,10 @@
 
 **There in one Jump_Server which is available in public location and we have one App Server with private IP is also avaible in same VCN now we are trying to create connection from Jump to App server:**
 
+<img width="731" height="427" alt="image" src="https://github.com/user-attachments/assets/7570ebaa-e7fd-466b-833c-2d9a9c0ca5e6" />
+
+***
+
 # **Servers detail:**
 
 <img width="503" height="158" alt="image" src="https://github.com/user-attachments/assets/c310ed6b-103a-479f-8506-3de9deefdb41" />
