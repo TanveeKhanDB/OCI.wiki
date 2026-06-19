@@ -18,3 +18,20 @@ It's a built-in tool in Oracle Cloud Infrastructure's Console that gives you a g
 <img width="913" height="548" alt="image" src="https://github.com/user-attachments/assets/719c71bf-bfb3-4b39-8f7a-e82300b6e3b7" />
 
 <img width="802" height="292" alt="image" src="https://github.com/user-attachments/assets/87671b77-b9ed-43d4-a1c9-082c1d9b84c5" />
+
+***
+# How to check Network visualizer in OCI.
+
+<img width="1782" height="788" alt="image" src="https://github.com/user-attachments/assets/99ada1af-2146-4a27-a8f3-4e9a0255e21f" />
+
+<img width="1438" height="615" alt="image" src="https://github.com/user-attachments/assets/fcdf93ac-ab23-4f36-b3d7-8d04523011fd" />
+
+
+<img width="1865" height="782" alt="image" src="https://github.com/user-attachments/assets/20ba89b8-a204-4645-8f59-86f30a6e5730" />
+
+We can see all the details by click the specific network component:
+
+<img width="1821" height="768" alt="image" src="https://github.com/user-attachments/assets/e17d7f0a-62fb-4eca-9d21-e7b3ca60b6e0" />
+
+<img width="1806" height="782" alt="image" src="https://github.com/user-attachments/assets/2e5002f7-dd3f-4784-86e7-3b710980a75a" />
+
