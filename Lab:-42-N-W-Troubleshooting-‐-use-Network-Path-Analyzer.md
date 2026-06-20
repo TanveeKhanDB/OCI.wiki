@@ -51,4 +51,6 @@ Key uses: connectivity troubleshooting between subnets, validating firewall rule
 <img width="1826" height="740" alt="image" src="https://github.com/user-attachments/assets/152d9d08-6ce1-48ee-b510-15c18d9148fa" />
 <img width="1816" height="807" alt="image" src="https://github.com/user-attachments/assets/2bd9bc45-6ecc-4fc2-98fe-8cf64cc847b0" />
 
+**Getting Error:**
+<img width="1082" height="300" alt="image" src="https://github.com/user-attachments/assets/fefb3b99-291c-4da3-9107-35da5d3b5c9a" />
 
