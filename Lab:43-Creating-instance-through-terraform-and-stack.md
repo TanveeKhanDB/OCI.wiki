@@ -26,4 +26,22 @@ Key Benefits in OCI specifically:
 <img width="742" height="417" alt="image" src="https://github.com/user-attachments/assets/38cb11e7-81a2-48ab-b1cc-0b961ccb8080" />
 
 
-# stack
+# Stack
+
+**In OCI (and Terraform generally), a Stack is a collection of Terraform configuration files (.tf) bundled together as a deployable unit. Think of it as a "package" of infrastructure code that OCI's Resource Manager can run, track, and manage — including its state. One Stack = one environment's complete infrastructure definition.**
+
+**A Stack is your infrastructure in a zip file — OCI Resource Manager unpacks it, runs it, tracks its state, and lets you update or destroy it cleanly at any time.**
+
+**The real power of a Stack over raw Terraform is that OCI Resource Manager handles the state file for you — no S3 bucket, no manual backend config, no team conflicts. It just works, natively, inside the console.**
+
+## Key Points:
+<img width="631" height="276" alt="image" src="https://github.com/user-attachments/assets/b759d404-e140-466c-bca1-276faf5b1232" />
+
+## What is a Terraform Stack in OCI
+<img width="606" height="407" alt="image" src="https://github.com/user-attachments/assets/7db81a95-9e1f-4659-a05e-81774d0940ee" />
+
+## Terraform Stack lifecycle in OCI
+**Here is the lifecycle — how you go from writing a Stack to a fully running OCI environment, step by step**
+
+<img width="627" height="337" alt="image" src="https://github.com/user-attachments/assets/b1caa965-bfd6-4245-9f8b-33c27501ebc5" />
+
