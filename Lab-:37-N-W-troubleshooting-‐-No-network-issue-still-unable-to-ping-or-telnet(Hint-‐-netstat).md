@@ -64,8 +64,9 @@ Now port 80 is showing
 
 ``telnet 10.0.0.153 80``
 
-Its working 
+
 <img width="731" height="968" alt="image" src="https://github.com/user-attachments/assets/0fa764ba-832c-4c9b-a588-6aed68d18e0e" />
 
+**Finally Its working**
 
 
