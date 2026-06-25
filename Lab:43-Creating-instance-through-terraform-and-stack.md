@@ -1,8 +1,10 @@
 # Terraform:
 
-**Terraform is an open-source Infrastructure as Code (IaC) tool by HashiCorp that lets you define, provision, and manage cloud infrastructure using simple configuration files (.tf files) instead of manually clicking through a console.**
+* **Terraform is an open-source Infrastructure as Code (IaC) tool by HashiCorp that lets you define, provision, and manage cloud infrastructure using simple configuration files (.tf files) instead of manually clicking through a console.**
 
-**Terraform turns your OCI infrastructure into version-controlled, repeatable, automated code — eliminating manual effort, human error, and configuration drift permanently.**
+* **Terraform turns your OCI infrastructure into version-controlled, repeatable, automated code — eliminating manual effort, human error, and configuration drift permanently.**
+
+* **Terraform is a constructive and distructive language it can create and terminate Infrastructure however resource management is not possible by this language.**
 
 ##  Example — create an OCI VCN with Terraform
 <img width="575" height="198" alt="image" src="https://github.com/user-attachments/assets/83f7aee8-4ce9-410a-a0e2-c37a1cf1baeb" />
