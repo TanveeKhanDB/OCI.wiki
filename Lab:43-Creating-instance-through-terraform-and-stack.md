@@ -47,3 +47,29 @@ Key Benefits in OCI specifically:
 
 <img width="627" height="337" alt="image" src="https://github.com/user-attachments/assets/b1caa965-bfd6-4245-9f8b-33c27501ebc5" />
 
+
+***
+# Creating instance via terraform and stack method by CLI:
+
+<img width="1888" height="853" alt="image" src="https://github.com/user-attachments/assets/f8fd31a7-186a-4aea-b78f-4cbd523d59c0" />
+<img width="1401" height="746" alt="image" src="https://github.com/user-attachments/assets/32f82f7c-7ed7-483c-a7af-8aafceb8f871" />
+<img width="1747" height="810" alt="image" src="https://github.com/user-attachments/assets/bf478f1f-cfc3-4c76-ba8b-08fada4fb87e" />
+<img width="1738" height="567" alt="image" src="https://github.com/user-attachments/assets/7935b788-b689-4a83-93d4-d7fa0fda2d1a" />
+<img width="1316" height="228" alt="image" src="https://github.com/user-attachments/assets/99fdebe3-b7ba-46d9-8053-5a1d6b27a6e0" />
+
+**Opne OCI Code Editor:**
+<img width="1866" height="893" alt="image" src="https://github.com/user-attachments/assets/3440c5d4-1359-4669-87e7-7cef51a7fea4" />
+<img width="1727" height="652" alt="image" src="https://github.com/user-attachments/assets/a77a2109-2045-47a0-a221-dac809c3a5c0" />
+
+**Needs to fill the required OCI details for our Terraform script under the OCI block**
+
+provider "oci" {
+  auth             = "APIKey"
+  tenancy_ocid     = "ocid1.tenancy.oc1...."
+  user_ocid        = "ocid1.user.oc1...."
+  fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+  private_key_path = "~/.oci/oci_api_key.pem"
+  region           = "us-phoenix-1"
+}
+
+
