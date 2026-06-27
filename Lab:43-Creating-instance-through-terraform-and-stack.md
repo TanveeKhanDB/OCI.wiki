@@ -137,6 +137,14 @@ Save this key in a seprate file under OCI code editor:
 
 
 
+**Valiting the instance creation by terraform code:**
+
+<img width="1463" height="488" alt="image" src="https://github.com/user-attachments/assets/7edb36c3-bfad-465f-835d-2eec3636bb41" />
 
 
+**Deleting the instance:**
+<img width="1395" height="279" alt="image" src="https://github.com/user-attachments/assets/d0164888-d431-4cd1-bee3-fa69943c64c3" />
+<img width="788" height="186" alt="image" src="https://github.com/user-attachments/assets/51231929-7e5d-4107-95bc-c3ca7e4a2964" />
+<img width="1445" height="257" alt="image" src="https://github.com/user-attachments/assets/5f395a70-200d-4f17-83d2-1bf92ad63345" />
+<img width="1541" height="471" alt="image" src="https://github.com/user-attachments/assets/7154d697-5a79-4db7-b23e-537f9877d32a" />
 
