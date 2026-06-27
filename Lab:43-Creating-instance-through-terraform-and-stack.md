@@ -137,7 +137,7 @@ Save this key in a seprate file under OCI code editor:
 
 
 
-**Valiting the instance creation by terraform code:**
+**Validating the instance creation by terraform code:**
 
 <img width="1463" height="488" alt="image" src="https://github.com/user-attachments/assets/7edb36c3-bfad-465f-835d-2eec3636bb41" />
 
@@ -147,4 +147,34 @@ Save this key in a seprate file under OCI code editor:
 <img width="788" height="186" alt="image" src="https://github.com/user-attachments/assets/51231929-7e5d-4107-95bc-c3ca7e4a2964" />
 <img width="1445" height="257" alt="image" src="https://github.com/user-attachments/assets/5f395a70-200d-4f17-83d2-1bf92ad63345" />
 <img width="1541" height="471" alt="image" src="https://github.com/user-attachments/assets/7154d697-5a79-4db7-b23e-537f9877d32a" />
+
+***
+
+
+# Creating instance via terraform and stack method by GUI:
+<img width="1172" height="487" alt="image" src="https://github.com/user-attachments/assets/89e43db8-a86b-4451-93c3-ce4b2f54d20f" />
+
+<img width="1843" height="854" alt="image" src="https://github.com/user-attachments/assets/82ddd1b9-91a4-4541-a1a3-b25e1e52f858" />
+<img width="1382" height="783" alt="image" src="https://github.com/user-attachments/assets/14c9c931-11ce-4807-bf1a-59202aa9453f" />
+<img width="1915" height="827" alt="image" src="https://github.com/user-attachments/assets/81aa50ad-59a5-4840-bb88-12cf28955366" />
+<img width="1672" height="776" alt="image" src="https://github.com/user-attachments/assets/b267583d-4cca-4d58-bb5d-8f658afbef43" />
+<img width="1896" height="856" alt="image" src="https://github.com/user-attachments/assets/5bc50335-89f8-4012-b9f1-daa42940db37" />
+<img width="1918" height="461" alt="image" src="https://github.com/user-attachments/assets/c927f35e-5069-4b15-a625-70a4c9595c0c" />
+
+<img width="1857" height="761" alt="image" src="https://github.com/user-attachments/assets/c826a646-4645-424b-989d-9220fa8b6932" />
+<img width="1542" height="460" alt="image" src="https://github.com/user-attachments/assets/08f69c7f-e382-4ef8-81c7-296494851c5c" />
+
+**As an output Jump_Server has been created:**
+
+<img width="1882" height="483" alt="image" src="https://github.com/user-attachments/assets/1c50b433-37e1-4f68-a5cc-9c9183a164df" />
+
+<img width="1916" height="612" alt="image" src="https://github.com/user-attachments/assets/18e1f99c-d304-4244-ae0b-ec1a02ca6c60" />
+<img width="1840" height="836" alt="image" src="https://github.com/user-attachments/assets/27961cc1-07fb-45f5-9ac7-9ecd8ecd1415" />
+
+
+`It has a default log files which keeps all the steps it should not be deleted.`
+
+
+<img width="1883" height="825" alt="image" src="https://github.com/user-attachments/assets/d94a14d6-3078-4808-9754-b1dadedc0642" />
+<img width="1867" height="441" alt="image" src="https://github.com/user-attachments/assets/c4990088-1477-4343-bd6e-5629036cf2f7" />
 
