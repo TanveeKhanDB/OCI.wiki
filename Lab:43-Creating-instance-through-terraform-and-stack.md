@@ -63,13 +63,29 @@ Key Benefits in OCI specifically:
 
 **Needs to fill the required OCI details for our Terraform script under the OCI block**
 
-provider "oci" {
-  auth             = "APIKey"
-  tenancy_ocid     = "ocid1.tenancy.oc1...."
-  user_ocid        = "ocid1.user.oc1...."
-  fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
-  private_key_path = "~/.oci/oci_api_key.pem"
-  region           = "us-phoenix-1"
-}
+`provider "oci" {`
 
+  `auth             = "APIKey"`
+
+  `tenancy_ocid     = ""`
+
+  `user_ocid        = ""`
+
+  `fingerprint      = ""`
+
+  `private_key_path = ""`
+
+  `region           = ""`
+
+`}`
+
+**Generating Key :**
+<img width="1187" height="687" alt="image" src="https://github.com/user-attachments/assets/e2986926-a3c5-4ad4-afb7-a1c9882b5920" />
+
+As we don't have server or public key created as of now hence choosing Generate Key so OCI will create it automatically:
+<img width="1328" height="436" alt="image" src="https://github.com/user-attachments/assets/7c73c8ac-5208-44d2-9398-ec1abbe44c21" />
+
+<img width="748" height="747" alt="image" src="https://github.com/user-attachments/assets/87e41f5b-39b3-476b-be42-62a00ee86a3f" />
+
+<img width="1462" height="413" alt="image" src="https://github.com/user-attachments/assets/a25530de-348c-4bea-8e3f-11f4c4f19787" />
 
