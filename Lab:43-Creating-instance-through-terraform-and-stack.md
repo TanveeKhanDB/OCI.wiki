@@ -167,8 +167,8 @@ Save this key in a seprate file under OCI code editor:
 **As an output Jump_Server has been created:**
 
 <img width="1882" height="483" alt="image" src="https://github.com/user-attachments/assets/1c50b433-37e1-4f68-a5cc-9c9183a164df" />
+<img width="1907" height="556" alt="image" src="https://github.com/user-attachments/assets/1fca4ef8-bfbe-4974-9b9f-7aa52a8f452d" />
 
-<img width="1916" height="612" alt="image" src="https://github.com/user-attachments/assets/18e1f99c-d304-4244-ae0b-ec1a02ca6c60" />
 <img width="1840" height="836" alt="image" src="https://github.com/user-attachments/assets/27961cc1-07fb-45f5-9ac7-9ecd8ecd1415" />
 
 
