@@ -89,3 +89,34 @@ As we don't have server or public key created as of now hence choosing Generate 
 
 <img width="1462" height="413" alt="image" src="https://github.com/user-attachments/assets/a25530de-348c-4bea-8e3f-11f4c4f19787" />
 
+Save this key in a seprate file under OCI code editor:
+<img width="1092" height="668" alt="image" src="https://github.com/user-attachments/assets/b9a8fc50-5459-478d-ac1f-8ee52dc30e5b" />
+
+<img width="1027" height="732" alt="image" src="https://github.com/user-attachments/assets/054405eb-1a63-4a51-8a8e-ab60877c8c8d" />
+
+## Imp commands for terraform script:
+
+**To initiate the terraform script:**
+`terraform init`
+
+**To see the plan of terraform script:**
+`terraform plan`
+
+
+**To apply or create the instance in the terraform script:**
+`terraform apply`
+
+
+**To destroy or delete the instance in the terraform script:**
+`terraform destroy`
+
+**Initialization:**
+
+<img width="617" height="102" alt="image" src="https://github.com/user-attachments/assets/1011168a-7f0a-48b5-97d2-a4f6f86308f3" />
+<img width="716" height="165" alt="image" src="https://github.com/user-attachments/assets/625691e3-783d-40c6-bd86-831510577dcb" />
+
+
+**view the planning:**
+<img width="1072" height="612" alt="image" src="https://github.com/user-attachments/assets/c222f29b-d095-466d-b542-151150fbe210" />
+
+Getting this error again and again I have tried everything.
