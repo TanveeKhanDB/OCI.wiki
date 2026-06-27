@@ -150,8 +150,10 @@ Save this key in a seprate file under OCI code editor:
 
 ***
 
-
 # Creating instance via terraform and stack method by GUI:
+***
+
+
 <img width="1172" height="487" alt="image" src="https://github.com/user-attachments/assets/89e43db8-a86b-4451-93c3-ce4b2f54d20f" />
 
 <img width="1843" height="854" alt="image" src="https://github.com/user-attachments/assets/82ddd1b9-91a4-4541-a1a3-b25e1e52f858" />
