@@ -125,13 +125,18 @@ Save this key in a seprate file under OCI code editor:
 <img width="477" height="38" alt="image" src="https://github.com/user-attachments/assets/16817aba-1e82-494b-a8b6-2248c3d618f7" />
 
 
-**Instance creation:**
-<img width="1335" height="285" alt="image" src="https://github.com/user-attachments/assets/812c9bd6-e081-4691-b6f0-5e147b529c2b" />
+****Instance creation:****
 
+<img width="1335" height="285" alt="image" src="https://github.com/user-attachments/assets/812c9bd6-e081-4691-b6f0-5e147b529c2b" />
 <img width="427" height="32" alt="image" src="https://github.com/user-attachments/assets/12e347db-442c-40a6-a3de-3733d57461c5" />
 
-<img width="618" height="162" alt="image" src="https://github.com/user-attachments/assets/d8f21e6d-a62d-483a-9570-284b9c5fb108" />
+
 
 <img width="1464" height="307" alt="image" src="https://github.com/user-attachments/assets/6d1d5326-8e80-493e-bf17-e27cf6e9a66a" />
 
-<img width="1464" height="307" alt="image" src="https://github.com/user-attachments/assets/c76612be-5523-4f24-838a-352fc7221347" />
+
+
+
+
+
+
