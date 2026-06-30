@@ -1,4 +1,4 @@
-# Terrafomr commands:
+# Terraform commands:
 
 <img width="703" height="363" alt="image" src="https://github.com/user-attachments/assets/3f1718bc-1bff-4a3e-adbf-33acb7ba997d" />
 
