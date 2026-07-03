@@ -1,4 +1,13 @@
-# modular approach
+# Non modular approach
+<img width="692" height="378" alt="image" src="https://github.com/user-attachments/assets/ff6aedbc-fa4e-4633-a549-e48b82f3adae" />
+
+
+
+
+# modular approach:
+<img width="737" height="587" alt="image" src="https://github.com/user-attachments/assets/3b4ed669-5ef7-4a30-a1e1-c4be371cf5b2" />
+
+<img width="736" height="346" alt="image" src="https://github.com/user-attachments/assets/be1dac68-aba6-42ef-867b-d1d527aac9bd" />
 
 ## Requierment:
 
