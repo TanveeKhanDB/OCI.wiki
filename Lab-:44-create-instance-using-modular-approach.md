@@ -84,8 +84,8 @@ Steps to perform modular approch in OCI:
 ****S7.Finallay insatnce has been created:****
 <img width="1552" height="421" alt="image" src="https://github.com/user-attachments/assets/61565fa4-d412-4ec4-9863-5912f6fcd56d" />
 
-S8. Destroying the Dev instance:
-****`terrraform destroy`
+**S8. Destroying the Dev instance:**
+`terrraform destroy`
 <img width="1456" height="563" alt="image" src="https://github.com/user-attachments/assets/8621d23a-0e2c-4290-8895-704f04464ea4" />
 
 <img width="1128" height="420" alt="image" src="https://github.com/user-attachments/assets/0dd68642-d521-4a51-88d3-002f644f6722" />
