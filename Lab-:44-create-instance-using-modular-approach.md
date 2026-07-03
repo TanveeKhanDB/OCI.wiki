@@ -84,4 +84,13 @@ Steps to perform modular approch in OCI:
 ****S7.Finallay insatnce has been created:****
 <img width="1552" height="421" alt="image" src="https://github.com/user-attachments/assets/61565fa4-d412-4ec4-9863-5912f6fcd56d" />
 
+S8. Destroying the Dev instance:
+****`terrraform destroy`
+<img width="1456" height="563" alt="image" src="https://github.com/user-attachments/assets/8621d23a-0e2c-4290-8895-704f04464ea4" />
+
+<img width="1128" height="420" alt="image" src="https://github.com/user-attachments/assets/0dd68642-d521-4a51-88d3-002f644f6722" />
+<img width="1152" height="580" alt="image" src="https://github.com/user-attachments/assets/d12393ef-38c4-4c1b-acaa-9b7e7a1b9509" />
+<img width="1621" height="402" alt="image" src="https://github.com/user-attachments/assets/f87d9b5f-a7c0-4eec-babc-9c0c343adac5" />
+
+
 ****``Note``: we can create multiple instance with respect to diff deparatment such as UAT, Prod,testing following the same logic.****
