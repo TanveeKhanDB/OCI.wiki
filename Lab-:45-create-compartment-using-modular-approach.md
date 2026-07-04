@@ -4,3 +4,24 @@
 
 
 # Steps to create compartment by terraform code with Modular approch
+
+**S1. I have created on tamplate as terra_compartment_tamplate**
+
+<img width="322" height="470" alt="image" src="https://github.com/user-attachments/assets/324f2538-e217-418e-936d-6af8fbef4f4d" />
+
+**S2. Terraform plan is working fine**
+```
+terraform plan
+```
+<img width="1396" height="232" alt="image" src="https://github.com/user-attachments/assets/94fe296a-d807-4436-ba3a-289f2ec03250" />
+<img width="462" height="220" alt="image" src="https://github.com/user-attachments/assets/e81206b8-0271-4718-bd92-2ab7c5936759" />
+
+
+**S3. Getting error while creating compartment:**
+
+````
+terraform apply
+````
+
+<img width="1432" height="290" alt="image" src="https://github.com/user-attachments/assets/2754b3fb-ddc9-48e0-8273-a87c3db53c6e" />
+
