@@ -9,7 +9,12 @@
 
 <img width="322" height="470" alt="image" src="https://github.com/user-attachments/assets/324f2538-e217-418e-936d-6af8fbef4f4d" />
 
-**S2. Terraform plan is working fine**
+**S2. Providing OCID of our teanancy where going to create compartment.**
+<img width="1820" height="786" alt="image" src="https://github.com/user-attachments/assets/6c214cad-394e-49ae-a3ab-b0fa55c49a51" />
+<img width="1430" height="417" alt="image" src="https://github.com/user-attachments/assets/76cb390e-634b-4620-9f96-fb21860d1aa7" />
+
+
+**S3. Terraform plan is working fine**
 ```
 terraform plan
 ```
@@ -17,7 +22,7 @@ terraform plan
 <img width="462" height="220" alt="image" src="https://github.com/user-attachments/assets/e81206b8-0271-4718-bd92-2ab7c5936759" />
 
 
-**S3. Getting error while creating compartment:**
+**S4. Succesfully creation of parent compartment which is Blinkit:**
 
 ````
 terraform apply
