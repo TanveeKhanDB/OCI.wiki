@@ -27,7 +27,13 @@ terraform plan
 ````
 terraform apply
 ````
-<img width="1127" height="278" alt="image" src="https://github.com/user-attachments/assets/48b60926-2cf0-4f00-b6e1-991d6e1708da" />
+<img width="1303" height="301" alt="image" src="https://github.com/user-attachments/assets/8d57477b-251b-4dcd-93ab-37a6bde0e3b0" />
 
-<img width="1432" height="290" alt="image" src="https://github.com/user-attachments/assets/2754b3fb-ddc9-48e0-8273-a87c3db53c6e" />
+<img width="1520" height="277" alt="image" src="https://github.com/user-attachments/assets/d11435be-054b-4aeb-b101-9fc78acec3c1" />
+
+
+<img width="1812" height="655" alt="image" src="https://github.com/user-attachments/assets/614b0caa-fa34-442d-932b-612291bc2fe3" />
+
+<img width="1525" height="160" alt="image" src="https://github.com/user-attachments/assets/045570ee-6d31-490d-94b4-360a12ffc78b" />
+
 
