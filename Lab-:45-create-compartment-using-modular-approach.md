@@ -36,4 +36,9 @@ terraform apply
 
 <img width="1525" height="160" alt="image" src="https://github.com/user-attachments/assets/045570ee-6d31-490d-94b4-360a12ffc78b" />
 
+S5. Creating two child compartment under Blinkit 
+Blinkit_compute_and_storage
+Blinkit_networking
+
+<img width="1905" height="713" alt="image" src="https://github.com/user-attachments/assets/5dfbb648-50ed-4706-943d-887b59613c04" />
 
