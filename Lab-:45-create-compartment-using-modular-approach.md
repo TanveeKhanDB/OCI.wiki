@@ -42,3 +42,20 @@ terraform apply
 
 <img width="1905" height="713" alt="image" src="https://github.com/user-attachments/assets/5dfbb648-50ed-4706-943d-887b59613c04" />
 
+
+
+
+
+How to distroy any specific services in OCI by Terraform.
+
+```
+terraform destroy -target=module.<module_name>.<Resource_type>.<Resource_Name>
+```
+
+
+``` 
+terraform destroy -target=module.parent_compartment.oci_identity_compartment.compartment1
+```
+
+<img width="1517" height="232" alt="image" src="https://github.com/user-attachments/assets/f0286cf9-c5fe-4bdb-a871-3988835668f7" />
+
