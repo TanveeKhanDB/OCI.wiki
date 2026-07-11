@@ -17,7 +17,7 @@ source         = "./modules/network"
   vcn_cidr       = "10.0.0.0/16"
 compartment_id = var.compartment_id
   region         = var.region
-```}
+}
 ```
 
 # Step 2 — create security using network output
