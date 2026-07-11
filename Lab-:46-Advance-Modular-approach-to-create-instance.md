@@ -42,3 +42,6 @@ module "compute" {
 ```
 
 <img width="658" height="631" alt="image" src="https://github.com/user-attachments/assets/047a512b-52e0-4c5f-82ef-b21293bc6913" />
+
+# What is map in terraform:
+****In Terraform, a map is a core structural unordered collection type that stores data as key-value pairs, where each key is a unique string and maps to a value.****
