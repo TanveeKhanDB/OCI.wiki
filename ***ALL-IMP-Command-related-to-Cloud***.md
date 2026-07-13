@@ -3,66 +3,122 @@
 <img width="703" height="363" alt="image" src="https://github.com/user-attachments/assets/3f1718bc-1bff-4a3e-adbf-33acb7ba997d" />
 
 ## 1. Setup & initialization commands
-`terraform init`
+````
+terraform init
+````
+**Downloads the OCI provider plugin and initializes the working directory. Always run this first, and again whenever you add a new provider or module.**
 
-Downloads the OCI provider plugin and initializes the working directory. Always run this first, and again whenever you add a new provider or module.
+ ```
+terraform version
+```
 
-```terraform version```
+**Checks installed Terraform version — useful for compatibility checks with the OCI provider.**
 
-Checks installed Terraform version — useful for compatibility checks with the OCI provider.
+```
+terraform providers
+```
 
-`terraform providers`
-
-Lists all providers required by your configuration (e.g. registry.terraform.io/hashicorp/oci).
+**Lists all providers required by your configuration (e.g. registry.terraform.io/hashicorp/oci).**
 
 
-2. Validation & formatting commands
+## 2. Validation & formatting commands
+
+```
 terraform validate
+```
 
-Checks your .tf files for syntax errors and internal consistency — catches mistakes before you even plan.
+* **Checks your .tf files for syntax errors and internal consistency — catches mistakes before you even plan.**
+
+```
 terraform fmt
+```
 
-Auto-formats your .tf files into Terraform's standard style (indentation, spacing). Good practice before every commit.
+**Auto-formats your .tf files into Terraform's standard style (indentation, spacing). Good practice before every commit.**
+
+
+```
 terraform fmt -recursive
+```
 
-Formats all .tf files in subdirectories too — useful in larger module-based projects.
+* **Formats all .tf files in subdirectories too — useful in larger module-based projects.**
 
-3. Planning commands
+## 3. Planning commands
+
+```
 terraform plan
+```
+* **Generates an execution plan — shows exactly what will be created, changed, or destroyed on OCI without making any real changes. Always run before apply.**
 
-Generates an execution plan — shows exactly what will be created, changed, or destroyed on OCI without making any real changes. Always run before apply.
+```
 terraform plan -out=tfplan
+```
 
-Saves the plan to a file so the exact same plan can be applied later — prevents drift between plan and apply.
+*  **Saves the plan to a file so the exact same plan can be applied later — prevents drift between plan and apply.**
+
+
+```
 terraform plan -var="region=ap-mumbai-1"
+```
 
-Passes a variable value directly via command line, overriding variables.tf defaults.
+* **Passes a variable value directly via command line, overriding variables.tf defaults.**
 
-4. Provisioning (apply) commands
+
+
+## 4. Provisioning (apply) commands
+
+```
 terraform apply
+```
 
-Executes the plan and actually provisions resources on OCI — creates VCNs, compute, databases, etc. Prompts for confirmation (yes) before proceeding.
+* **Executes the plan and actually provisions resources on OCI — creates VCNs, compute, databases, etc. Prompts for confirmation (yes) before proceeding.**
+
+
+```
 terraform apply -auto-approve
+```
 
-Same as above but skips the manual confirmation prompt — used heavily in CI/CD pipelines.
+* **Same as above but skips the manual confirmation prompt — used heavily in CI/CD pipelines.**
+
+
+
+```
 terraform apply tfplan
+```
 
-Applies a previously saved plan file exactly as reviewed — best practice for production deployments.
+* **Applies a previously saved plan file exactly as reviewed — best practice for production deployments.**
+
+
+```
 terraform apply -target=oci_core_vcn.my_vcn
+```
 
-Applies only a specific resource instead of the entire configuration — useful for targeted fixes or staged rollouts.
+* **Applies only a specific resource instead of the entire configuration — useful for targeted fixes or staged rollouts.**
 
-5. State management commands
+## 5. State management commands
+
+```
 terraform state list
+```
 
-Lists all resources currently tracked in the state file — quick way to see what Terraform manages.
+* **Lists all resources currently tracked in the state file — quick way to see what Terraform manages.**
+
+
+```
 terraform state show oci_core_instance.my_vm
+```
 
-Shows detailed attributes of a specific resource from the state — IP address, OCID, shape, etc.
+* **Shows detailed attributes of a specific resource from the state — IP address, OCID, shape, etc.**
+
+```
 terraform state rm oci_core_instance.my_vm
+```
 
-Removes a resource from state tracking without deleting it from OCI — useful when you want Terraform to "forget" something.
-terraform import oci_core_vcn.my_vcn ocid1.vcn.oc1...
+* **Removes a resource from state tracking without deleting it from OCI — useful when you want Terraform to "forget" something.**
+
+```
+terraform import oci_core_vcn.<VCN_Name>_<ocid of my alrady created VCN>
+```
+```terraform import oci_core_vcn.my_vcn ocid1.vcn.oc1...```
 
 Brings an existing OCI resource (created manually) under Terraform management by importing its OCID into state.
 terraform refresh
