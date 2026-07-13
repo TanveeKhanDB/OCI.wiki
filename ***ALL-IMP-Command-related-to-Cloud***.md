@@ -118,23 +118,43 @@ terraform state rm oci_core_instance.my_vm
 ```
 terraform import oci_core_vcn.<VCN_Name>_<ocid of my alrady created VCN>
 ```
-```terraform import oci_core_vcn.my_vcn ocid1.vcn.oc1...```
 
-Brings an existing OCI resource (created manually) under Terraform management by importing its OCID into state.
+```
+terraform import oci_core_vcn.my_vcn ocid1.vcn.oc1...
+
+```
+
+* **Brings an existing OCI resource (created manually) under Terraform management by importing its OCID into state.**
+
+```
 terraform refresh
+```
 
-Updates the state file to match the real-world current status of resources on OCI — detects manual changes (drift).
+* **Updates the state file to match the real-world current status of resources on OCI — detects manual changes (drift).**
 
-6. Destruction commands
+
+
+## 6. Destruction commands
+
+
+```
 terraform destroy
+```
 
-Deletes all resources defined in the configuration from OCI — full teardown. Prompts for confirmation.
+* **Deletes all resources defined in the configuration from OCI — full teardown. Prompts for confirmation.**
+
+```
 terraform destroy -auto-approve
+```
 
-Same as above but skips confirmation — used in automated cleanup pipelines (e.g. tearing down temporary test environments).
+* **Same as above but skips confirmation — used in automated cleanup pipelines (e.g. tearing down temporary test environments).**
+
+
+```
 terraform destroy -target=oci_core_instance.my_vm
+```
 
-Destroys only a specific resource instead of the entire stack.
+* **Destroys only a specific resource instead of the entire stack.**
 
 7. Output & inspection commands
 terraform output
