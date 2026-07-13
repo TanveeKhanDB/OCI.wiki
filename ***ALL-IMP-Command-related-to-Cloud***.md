@@ -94,6 +94,7 @@ terraform apply -target=oci_core_vcn.my_vcn
 
 * **Applies only a specific resource instead of the entire configuration — useful for targeted fixes or staged rollouts.**
 
+
 ## 5. State management commands
 
 ```
@@ -133,7 +134,6 @@ terraform refresh
 * **Updates the state file to match the real-world current status of resources on OCI — detects manual changes (drift).**
 
 
-
 ## 6. Destruction commands
 
 
@@ -156,27 +156,49 @@ terraform destroy -target=oci_core_instance.my_vm
 
 * **Destroys only a specific resource instead of the entire stack.**
 
-7. Output & inspection commands
-terraform output
 
-Displays all output values defined in outputs.tf — e.g. public IP, VCN OCID, load balancer endpoint.
+## 7. Output & inspection commands
+
+```
+terraform output
+```
+
+**Displays all output values defined in outputs.tf — e.g. public IP, VCN OCID, load balancer endpoint.**
+
+```
 terraform output -json
+```
 
 Returns outputs in JSON format — useful for piping into scripts or other automation tools.
+
+```
 terraform show
+```
 
-Displays the full current state in human-readable format — every resource and its attributes.
+* **Displays the full current state in human-readable format — every resource and its attributes.**
+
+```
 terraform graph
+```
 
-Generates a visual dependency graph of all resources — shows what depends on what (can be piped into Graphviz).
+* **Generates a visual dependency graph of all resources — shows what depends on what (can be piped into Graphviz).**
 
-8. Workspace commands (multi-environment management)
+## 8. Workspace commands (multi-environment management)
+
+```
 terraform workspace new dev
+```
 
-Creates a new isolated workspace (e.g. Dev, UAT, Prod) — each with its own state file, using the same .tf code.
+* **Creates a new isolated workspace (e.g. Dev, UAT, Prod) — each with its own state file, using the same .tf code.**
+
+```
 terraform workspace select prod
+```
 
-Switches to a different workspace before running plan/apply.
+* **Switches to a different workspace before running plan/apply.**
+
+```
 terraform workspace list
+```
 
-Shows all available workspaces in the current project.
+* **Shows all available workspaces in the current project.**
