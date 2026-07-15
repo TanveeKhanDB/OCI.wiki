@@ -1,4 +1,4 @@
-# Terraform commands:
+# 1.Terraform commands:
 
 <img width="703" height="363" alt="image" src="https://github.com/user-attachments/assets/3f1718bc-1bff-4a3e-adbf-33acb7ba997d" />
 
@@ -202,3 +202,50 @@ terraform workspace list
 ```
 
 * **Shows all available workspaces in the current project.**
+
+***
+
+
+# 2.Common Git Commands
+
+**Initialize a new Git repository**
+
+
+```
+git init
+```
+
+Download an existing repository
+
+```
+git clone <repo> 
+```
+
+**`git status`** | View file and repository status
+
+**`git add <file> / git add`** | Stage changes
+
+**`git commit -m "message" `**| Save a snapshot of staged changes
+
+**`git log --oneline`** | View commit history
+
+**`git branch`** | List branches
+
+**`git checkout -b feature-x `**| Create and switch to a new branch
+
+**`git switch main`** | Switch branches
+
+**`git merge feature-x`** | Merge a branch into the current branch
+
+**`git pull origin main`** | Fetch and merge the latest changes
+
+**`git push origin main `**| Upload local commits to GitHub
+
+**`git remote -v`** | Show configured remote repositories
+
+**`git fetch`** | Download remote changes without merging
+
+**`git diff`** | Show code differences
+
+**`git restore <file>`** | Discard unstaged changes to a file
+
