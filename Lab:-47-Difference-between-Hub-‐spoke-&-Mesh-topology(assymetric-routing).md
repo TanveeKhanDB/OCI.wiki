@@ -16,9 +16,11 @@ A central hub VCN acts as the traffic controller. All spoke VCNs (Dev, UAT, Prod
 
 **Types of Hub-and-Spoke in OCI enterprise:**
 
-* Full hub-and-spoke — hub VCN has firewall/NVA, all traffic inspected centrally
-* Partial hub-and-spoke — some spokes bypass hub for low-risk traffic
-* Transitive hub-and-spoke — spoke-to-spoke traffic routes through hub via DRG
+* **` Full hub-and-spoke`** — hub VCN has firewall/NVA, all traffic inspected centrally.
+
+* **` Partial hub-and-spoke`** — some spokes bypass hub for low-risk traffic.
+
+* **`Transitive hub-and-spoke`** — spoke-to-spoke traffic routes through hub via DRG
 
 ## Mesh Topology:
 Every VCN connects directly to every other VCN. No central dependency. Think of it like a highway grid — you can go from any city to any other city directly without passing through a central point.
@@ -33,9 +35,9 @@ Every VCN connects directly to every other VCN. No central dependency. Think of 
 
 **Types of Mesh in OCI enterprise:**
 
-* Full mesh — every VCN peers with every other (N×(N-1)/2 peering connections)
-* Partial mesh — only select VCNs peer directly, others use hub
-* Dynamic mesh — connections established on demand via DRG route policies
+* **`Full mesh`** — every VCN peers with every other (N×(N-1)/2 peering connections)
+* **`Partial mesh`** — only select VCNs peer directly, others use hub
+* **`Dynamic mesh`** — connections established on demand via DRG route policies
 
 
 <img width="922" height="262" alt="image" src="https://github.com/user-attachments/assets/4b60a786-1c14-45d8-8ec8-b88f1d1bc0a7" />
@@ -61,3 +63,7 @@ Asymmetric routing happens when traffic takes one path to the destination and a 
 **`Fix 3 `**— Stateless security rules: In OCI Security Lists, add explicit rules for both directions (ingress AND egress) so even if paths differ slightly, both sides are permitted at the rule level.
 
 **`Fix 4`** — OCI Network Path Analyzer validation: After any architecture change, run NPA between source and destination to visually confirm the path is symmetric and no hop is blocking the return flow
+
+## Complete enterprise comparison table:
+
+<img width="848" height="550" alt="image" src="https://github.com/user-attachments/assets/715fcf81-7c25-47f8-ae5c-a6caf63a5ad4" />
