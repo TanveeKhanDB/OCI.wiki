@@ -1,4 +1,19 @@
-# 1.Terraform commands:
+# 1.What is Golang:
+
+* Go, also called Golang, is an open-source, statically typed, compiled programming language developed by Google in 2009.
+
+* It was designed to build fast, reliable, scalable, and concurrent software.
+
+
+* Go is a programming language designed to create high-performance applications that efficiently utilize modern multi-core processors.
+
+<img width="905" height="677" alt="image" src="https://github.com/user-attachments/assets/2f39bcfe-0015-4107-b6c7-e151604aa855" />
+
+
+
+<img width="646" height="435" alt="image" src="https://github.com/user-attachments/assets/fd73351a-ce62-4446-8036-eb0ce4fb0021" />
+
+# 2.Terraform commands:
 
 <img width="703" height="363" alt="image" src="https://github.com/user-attachments/assets/3f1718bc-1bff-4a3e-adbf-33acb7ba997d" />
 
@@ -206,7 +221,7 @@ terraform workspace list
 ***
 
 
-# 2.Common Git Commands
+# 3.Common Git Commands
 
 **Initialize a new Git repository**
 
