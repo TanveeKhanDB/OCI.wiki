@@ -236,31 +236,97 @@ Download an existing repository
 git clone <repo> 
 ```
 
-**`git status`** | View file and repository status
+** View file and repository status**
 
-**`git add <file> / git add`** | Stage changes
 
-**`git commit -m "message" `**| Save a snapshot of staged changes
+```
+git status
+```
 
-**`git log --oneline`** | View commit history
+**Stage changes**
 
-**`git branch`** | List branches
 
-**`git checkout -b feature-x `**| Create and switch to a new branch
+```
+git add <file> / git add
 
-**`git switch main`** | Switch branches
+```
 
-**`git merge feature-x`** | Merge a branch into the current branch
+** Save a snapshot of staged changes**
 
-**`git pull origin main`** | Fetch and merge the latest changes
+```
+git commit -m "message
 
-**`git push origin main `**| Upload local commits to GitHub
+```
 
-**`git remote -v`** | Show configured remote repositories
+**View commit history**
 
-**`git fetch`** | Download remote changes without merging
+```
+git log --oneline
+```
 
-**`git diff`** | Show code differences
+**List branches**
 
-**`git restore <file>`** | Discard unstaged changes to a file
+```
+git branch
+``` 
+
+**Create and switch to a new branch**
+
+```
+git checkout -b feature-x
+```
+
+**Switch branches**
+
+```
+git switch main
+```
+
+**Merge a branch into the current branch**
+
+
+```
+git merge feature-x
+```
+
+**Fetch and merge the latest changes**
+
+```
+git pull origin main
+```
+
+**Upload local commits to GitHub**
+
+```
+git push origin main
+```
+
+**Show configured remote repositories**
+
+```
+git remote -v
+```
+
+**Download remote changes without merging**
+
+
+```
+git fetch
+
+```
+
+**Show code differences**
+
+```
+git diff
+
+```
+
+
+**Discard unstaged changes to a file**
+
+
+```
+git restore <file>
+```
 
