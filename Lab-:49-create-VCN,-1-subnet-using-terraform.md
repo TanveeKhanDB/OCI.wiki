@@ -1,9 +1,6 @@
-**Summary**: In this lab I will create on VCN and 1 subnet for my Blinkit application.
-
 # Requierment:
 
 <img width="1024" height="1536" alt="ChatGPT Image Aug 8, 2026, 09_45_40 PM" src="https://github.com/user-attachments/assets/d58d292b-ec73-48e8-ad91-4738325e8452" />
-
 
 
 # Network Architecture Design Objective
@@ -76,4 +73,10 @@ This improves:
 <img width="671" height="485" alt="image" src="https://github.com/user-attachments/assets/cd3c5916-3541-4f2a-ab82-0706aa3f2fb4" />
 
 
+## Project Structure
+
+<img width="375" height="322" alt="image" src="https://github.com/user-attachments/assets/e712c2ad-d0de-4dbe-a6cd-dcabf83d0617" />
+
+## Final Terraform Flow
+<img width="402" height="827" alt="image" src="https://github.com/user-attachments/assets/0da5dbee-2b8b-4f6c-a918-d086b273dd51" />
 
