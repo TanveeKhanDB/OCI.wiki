@@ -1,6 +1,6 @@
 # What is Route table (RT)
 
-**Route table is a collection of routing rules that determines where network traffic should be directed in a cloud or network environment. Mainly It decides the path for incoming/outgoing traffic.**
+**A Route Table is a collection of routing rules that determines where network traffic should be forwarded based on its destination. It mainly controls the path for outgoing traffic from a subnet to destinations such as other VCNs, the Internet, on-premises networks, or OCI services..**
 
 **Usage of Route Table**
 
