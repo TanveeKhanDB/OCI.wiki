@@ -22,8 +22,43 @@ It is simply the act of linking a VCN (or on-premises connection) to the DRG so 
 * You update route tables in each attached VCN's subnet, pointing relevant traffic (e.g., your on-prem CIDR range) toward the DRG.
 
 * Once attached and routed, the DRG handles moving packets between all connected networks — on-prem ↔ VCN, or VCN ↔ VCN — without you manually managing every path.
-<img width="266" height="550" alt="image" src="https://github.com/user-attachments/assets/3a369ac0-930e-4a28-966e-256dbd1fb143" />
 
-**Using custom image while creating Spoke instance.**
+
+
+
+
+## Validation:
+ 
+### Step:1 Login to Bastioan_Instance.
+<img width="727" height="170" alt="image" src="https://github.com/user-attachments/assets/0e329cc8-b1d4-4e69-b57d-a33c597077d4" />
+
+### Step:2 Ping to Meesho_spoke_instance via Bastioan_Instance
+<img width="632" height="227" alt="image" src="https://github.com/user-attachments/assets/7cd8ee99-a584-47fc-8767-8746d67b2242" />
+
+
+### Step:3 Adding .ppk key under key section in Bastioan_Instance
+
+
+<img width="502" height="22" alt="image" src="https://github.com/user-attachments/assets/526e175f-2a99-4d3c-b1b5-86060c8bdf33" />
+
+<img width="682" height="546" alt="image" src="https://github.com/user-attachments/assets/6662530c-ddc7-4a3b-bb24-9807bd42c389" />
+
+
+### Step:4 Providing read and write access to the key
+<img width="535" height="20" alt="image" src="https://github.com/user-attachments/assets/80fd0ffb-97e3-4cb8-b29a-d326ed4ae5b0" />
+
+
+### Step:5 Login to Meesho_spoke_instance via Bastioan_Instance followed by ssh key.
+<img width="645" height="40" alt="image" src="https://github.com/user-attachments/assets/062fd8e7-9898-4da6-a235-332456360d18" />
+
+
+### Step:6 Checking the hardening software which is used to create Meesho_spoke_instance.
 <img width="1847" height="707" alt="image" src="https://github.com/user-attachments/assets/6fcb4936-aa90-4855-9a6e-869779d98d91" />
+<img width="847" height="127" alt="image" src="https://github.com/user-attachments/assets/bf0436ed-b555-4d3d-bce1-7d61841dbc0e" />
+
+
+
+
+
+
 
