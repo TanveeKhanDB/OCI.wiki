@@ -1,4 +1,9 @@
-# What is Hub and Spoke Architecture:
+# Requirement:
+
+**In this lab, we will create one Bastion Server in the public subnet of the Hub VCN and establish secure connectivity to an Application Server in the private subnet of the Spoke VCN using a Dynamic Routing Gateway (DRG).**
+
+# Planning and execution:
+<img width="1536" height="1024" alt="Hub N Spoke by DRG" src="https://github.com/user-attachments/assets/88b3e4ad-8268-4fb8-a840-e0c1740f8902" />
 
 
 ## Dynamic Routing Gateway (DRG): 
@@ -29,6 +34,9 @@ It is simply the act of linking a VCN (or on-premises connection) to the DRG so 
 
 ## Validation:
  
+
+<img width="1837" height="622" alt="image" src="https://github.com/user-attachments/assets/0b7343bd-7f66-493b-a0fd-7c16d29b4fd8" />
+
 ### Step:1 Login to Bastioan_Instance.
 <img width="727" height="170" alt="image" src="https://github.com/user-attachments/assets/0e329cc8-b1d4-4e69-b57d-a33c597077d4" />
 
@@ -40,6 +48,7 @@ It is simply the act of linking a VCN (or on-premises connection) to the DRG so 
 
 
 <img width="502" height="22" alt="image" src="https://github.com/user-attachments/assets/526e175f-2a99-4d3c-b1b5-86060c8bdf33" />
+`
 
 <img width="682" height="546" alt="image" src="https://github.com/user-attachments/assets/6662530c-ddc7-4a3b-bb24-9807bd42c389" />
 
@@ -55,6 +64,7 @@ It is simply the act of linking a VCN (or on-premises connection) to the DRG so 
 ### Step:6 Checking the hardening software which is used to create Meesho_spoke_instance.
 <img width="1847" height="707" alt="image" src="https://github.com/user-attachments/assets/6fcb4936-aa90-4855-9a6e-869779d98d91" />
 <img width="847" height="127" alt="image" src="https://github.com/user-attachments/assets/bf0436ed-b555-4d3d-bce1-7d61841dbc0e" />
+
 
 
 
