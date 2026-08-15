@@ -8,6 +8,9 @@ It is OCI's central router that connects your cloud network to the outside world
 
 It is simply the act of linking a VCN (or on-premises connection) to the DRG so traffic can flow through it. Think of the DRG as an airport hub, and each attachment as a gate connecting one terminal (VCN) to that hub.
 
+<img width="912" height="467" alt="image" src="https://github.com/user-attachments/assets/e07a89d2-2a96-49b7-aba9-c3e6e5ceba78" />
+
+
 ## Working flow:
 
 * You create a DRG as a standalone object — it doesn't belong to any single VCN.
