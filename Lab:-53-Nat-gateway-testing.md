@@ -19,16 +19,32 @@
 ***
 # Steps by step process to Create NAT gateways and downaload the telenet and http in private instance inside Meesho_pvt_instance in Spoke by OCI Console:
 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
-Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+1. Step 
+-----------------------------------------
+1. Step : Login vai putty to public instace Hub_public_instance:
+ 
