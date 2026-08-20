@@ -14,3 +14,21 @@
 **`Destination CIDR: 0.0.0.0/0`**
 
 **`Target: NAT Gateway`**
+
+
+***
+# Steps by step process to Create NAT gateways and downaload the telenet and http in private instance inside Meesho_pvt_instance in Spoke by OCI Console:
+
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
+Step 
