@@ -22,6 +22,12 @@
 ***
 # Steps by step process to Create NAT gateways and downaload the telenet and http in private instance inside Meesho_pvt_instance in Spoke by OCI Console:
 
+### Private instance:
+<img width="757" height="197" alt="image" src="https://github.com/user-attachments/assets/fb165b46-2265-4c0f-a4d8-f323213c998e" />
+
+### Public instance:
+<img width="726" height="202" alt="image" src="https://github.com/user-attachments/assets/858fca4b-6974-46c5-a09f-f3c265862cc0" />
+
 ###  1. Step : Login vai putty to public instace Hub_public_instance:
 
 ### 2. Step : Ping Meesho_pvt_instance to validate DRG connectivity:
@@ -84,10 +90,10 @@ rpm -q httpd
 
 <img width="757" height="127" alt="image" src="https://github.com/user-attachments/assets/e63eb622-2fe7-4503-9d14-ec40586226f7" />
  
-### 8. Stpe: Validationg of overall network and flow by NAT and DRG by  Network path Visulizer:
+### 8. Stpe: Validation of overall network and flow includes NAT and DRG by  Network path Visulizer:
 <img width="945" height="695" alt="image" src="https://github.com/user-attachments/assets/d61ffd72-6bfb-4834-8bb8-994eb40b6cb5" />
 
-### 9. Validating the flow from Hub to spoke via in bulid service of OCI which is Network path Analyzer 
+### 9. Validating the flow from Hub to spoke via in bulid service of OCI which is Network path Analyzer: 
 
 <img width="1267" height="597" alt="image" src="https://github.com/user-attachments/assets/56c6359c-df5a-45f0-8155-ef598d9db3ec" />
 <img width="1031" height="612" alt="image" src="https://github.com/user-attachments/assets/5ba5c40b-c2ce-41a8-825d-9ddb0d5e23d9" />
