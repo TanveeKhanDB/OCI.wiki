@@ -28,12 +28,12 @@
 ### Public instance:
 <img width="726" height="202" alt="image" src="https://github.com/user-attachments/assets/858fca4b-6974-46c5-a09f-f3c265862cc0" />
 
-###  1. Step : Login vai putty to public instace Hub_public_instance:
+###  1. Step : Login vai putty to public instance Hub_public_instance:
 
 ### 2. Step : Ping Meesho_pvt_instance to validate DRG connectivity:
 <img width="966" height="272" alt="image" src="https://github.com/user-attachments/assets/47b9e175-fd28-4f7f-80f2-af2faa418df1" />
 
-### 3. Step: Assinging the .ppk(private key) to Hub_public_instance followed by read write permission:
+### 3. Step: Assinging the private key(.ppk) to Hub_public_instance followed by read write permission:
 ```
 vi ~/.ssh/key.pem
 ```
@@ -93,7 +93,7 @@ rpm -q httpd
 ### 8. Stpe: Validation of overall network and flow includes NAT and DRG by  Network path Visulizer:
 <img width="945" height="695" alt="image" src="https://github.com/user-attachments/assets/d61ffd72-6bfb-4834-8bb8-994eb40b6cb5" />
 
-### 9. Validating the flow from Hub to spoke via in bulid service of OCI which is Network path Analyzer: 
+### 9. Validating the flow from Hub to spoke by in bulid service of OCI which is Network path Analyzer: 
 
 <img width="1267" height="597" alt="image" src="https://github.com/user-attachments/assets/56c6359c-df5a-45f0-8155-ef598d9db3ec" />
 <img width="1031" height="612" alt="image" src="https://github.com/user-attachments/assets/5ba5c40b-c2ce-41a8-825d-9ddb0d5e23d9" />
