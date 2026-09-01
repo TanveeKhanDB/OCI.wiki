@@ -10,29 +10,29 @@ This is the way where we can send the files to OCI bucket via Linux machine. It 
 # Steps to perfom API connectivity and storage of file in OCI bucket
 
 
- Loing to server via putty
+*  Loing to server via putty
 
-Create a folder and file which is going to save in OCI bucket.
+* Create a folder and file which is going to save in OCI bucket.
 
- Downalond all the necessary package to create communication between OCI VM and Linux machine.
+*  Downalond all the necessary package to create communication between OCI VM and Linux machine.
 
-Create Confiq file under OCI (as VM is not awar about bucket because its not attacted to VM unlike block volume)
+* Create Confiq file under OCI (as VM is not awar about bucket because its not attacted to VM unlike block volume)
 
-Proive right to Linux machine to behave like user (you) by provide below details
- User OCID
- Tanancy OCID
- Default password: N/A
- Provide server location
- Allow to generate Key
+* Proive right to Linux machine to behave like user (you) by provide below details
+*  User OCID
+*  Tanancy OCID
+*  Default password: N/A
+*  Provide server location
+*  Allow to generate Key
 
- Map the generated key to the user by choosing the add API Key option under OCI
+*  Map the generated key to the user by choosing the add API Key option under OCI
 
-Connection stablished now we can share the file.
+* Connection stablished now we can share the file.
 
 
 ***
 
-**Create a Scritp dir under which .tar file which will save to object bucket.
+**Create a Scritp dir under which .tar file which will save to object bucket.**
 
  `tar -cvf scripts05052026.tar scripts`
 
