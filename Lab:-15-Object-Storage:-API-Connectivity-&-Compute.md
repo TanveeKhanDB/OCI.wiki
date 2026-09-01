@@ -34,18 +34,27 @@ This is the way where we can send the files to OCI bucket via Linux machine. It 
 
 **Create a Scritp dir under which .tar file which will save to object bucket.**
 
- `tar -cvf scripts05052026.tar scripts`
+``` 
+tar -cvf scripts05052026.tar scripts
+```
+
 
 <img width="522" height="252" alt="image" src="https://github.com/user-attachments/assets/5b849d27-19e9-4672-9db3-dbed7663471f" />
 
 
 **Already installed all the required python library:**
 
-`sudo dnf install python3`
+```
+sudo dnf install python3
+```
 
-`sudo dnf install python3-pip`
+````
+sudo dnf install python3-pip
+````
 
-`python3 -m pip install oci-cli --upgrade`
+````
+python3 -m pip install oci-cli --upgrade
+````
 
 
 
@@ -104,7 +113,9 @@ This is the way where we can send the files to OCI bucket via Linux machine. It 
 
 **Send file to object store via CLI**
 
-`oci os object put -bn TK_bucket1 --file scripts01012024.tar`
+```
+oci os object put -bn TK_bucket1 --file scripts01012024.tar
+```
 
 
 <img width="1493" height="650" alt="image" src="https://github.com/user-attachments/assets/beed369e-9eec-4eed-8286-60409d3a52c3" />
