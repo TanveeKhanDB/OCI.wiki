@@ -33,4 +33,12 @@ Setting up a Security Zone is a 5-step flow — define what's disallowed (recipe
 
 <img width="832" height="145" alt="image" src="https://github.com/user-attachments/assets/c20cad72-28ef-43be-bc4d-1db73f4d6817" />
 
+<img width="867" height="221" alt="image" src="https://github.com/user-attachments/assets/4a6a415c-f2a3-4007-8846-2042ae05f257" />
 
+# Default nature:
+
+* Resources in a security zone must not be accessible from the public internet by default.
+* A compartment and all its subcompartments belong to the same security zone by default — though you can assign a different security zone to a subcompartment if needed.
+* Every tenancy has a predefined Maximum Security Recipe — Oracle-managed, curated, and cannot be modified by customers.
+* Security Zone rules are enforced regardless of IAM role — even a tenancy admin cannot override a Security Zone policy violation through elevated permissions.
+* Cloud Guard must be enabled first — you cannot create Security Zones without Cloud Guard turned on, since Cloud Guard helps detect violations in resources that existed before the zone was created.
