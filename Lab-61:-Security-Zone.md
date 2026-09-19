@@ -1,0 +1,36 @@
+# What is Security Zone in OCI:
+
+**Security Zones in OCI are a governance feature that lets you attach a strict set of security policies to a compartment — any resource created inside automatically must comply, or OCI blocks the action outright.**
+
+**In other word OCI Security Zone is a compartment with strict security rules.**
+
+# Usage — what people actually use it for:
+
+1. Enforcing production-grade security automatically instead of relying on manual code review
+1. Preventing accidental internet exposure — blocks public subnets, public IPs, internet gateways by default
+1. Mandating encryption — forces CMK/Vault encryption on Block Volume, Object Storage, boot volumes
+1. Compliance-driven workloads — banking, healthcare, government where security policy must be enforced, not just documented
+
+# Requirements:
+<img width="832" height="305" alt="image" src="https://github.com/user-attachments/assets/a95282c5-2b67-4f5e-a5ab-a1b58b9e283f" />
+
+# Limitations:
+
+1. One-way restrictive — you cannot loosen rules per-resource; the whole compartment follows the recipe
+1. Not retroactive — resources already violating the policy must be fixed/moved before the zone activates
+1. Limited service coverage — not every OCI service is Security-Zone-enabled; some newer services aren't covered yet
+1. No partial exceptions — you can't whitelist one non-compliant resource inside an otherwise-compliant zone
+1. Compartment-level only — can't apply Security Zone rules to individual resources outside a compartment structure
+
+# Steps to create a Security Zone in OCI:
+Setting up a Security Zone is a 5-step flow — define what's disallowed (recipe), pick a clean compartment, attach the recipe, let OCI validate, and once active, every future resource creation attempt is checked against those rules automatically — no manual review needed.
+
+1. * **Create a Security Zone Recipe (or use an Oracle-maximum-security default recipe)** — defines which policies will be enforced
+1. * **Choose/create the target compartment** — must be dedicated, ideally empty
+1. * **Attach the recipe to the compartment** — this activates the Security Zone
+1. * **OCI validates compliance** — checks for any existing non-compliant resources
+1. * **Zone becomes active** — all future resource creation is now policy-enforced
+
+<img width="832" height="145" alt="image" src="https://github.com/user-attachments/assets/c20cad72-28ef-43be-bc4d-1db73f4d6817" />
+
+
