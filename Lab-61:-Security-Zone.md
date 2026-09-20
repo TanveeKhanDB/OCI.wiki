@@ -45,4 +45,6 @@ Setting up a Security Zone is a 5-step flow — define what's disallowed (recipe
 * Security Zone rules are enforced regardless of IAM role — even a tenancy admin cannot override a Security Zone policy violation through elevated permissions.
 * Cloud Guard must be enabled first — you cannot create Security Zones without Cloud Guard turned on, since Cloud Guard helps detect violations in resources that existed before the zone was created.
 
+<img width="805" height="386" alt="image" src="https://github.com/user-attachments/assets/b9e33570-3adb-4deb-bbcb-c180617dbdc1" />
+
 	
