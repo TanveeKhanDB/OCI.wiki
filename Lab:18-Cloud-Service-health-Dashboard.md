@@ -2,6 +2,8 @@
 
 **It shows real-time status of OCI services - whether they're working or having problems**
 
+**“The OCI Service Health Dashboard provides the real-time and historical status of OCI services across regions.**
+
 **WITHOUT DASHBOARD:**
 `Your app stops working → You don't know why → Could be OCI issue 😱`
 
