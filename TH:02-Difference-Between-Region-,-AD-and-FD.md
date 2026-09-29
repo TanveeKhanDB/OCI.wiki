@@ -56,6 +56,8 @@ Like separate power/network groups
 
 ### 🎯 Final One-Line Summary:
 
-👉 Region = Where
-👉 AD = Separate data centers for safety
-👉 FD = Internal protection from hardware failures
+👉 **Region** = `Where`
+
+👉 **AD**= `Separate data centers for safety`
+
+👉 **FD**= `Internal protection from hardware failures`
