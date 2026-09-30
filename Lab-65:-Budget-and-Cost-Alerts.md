@@ -122,3 +122,4 @@ Inspired by [Lab 65 — Budget](https://github.com/AnjaneeSingh2/Oracle-Cloud-In
 
 Example thresholds below are a starting point; choose values that fit your workload.
 
+<img width="1024" height="1536" alt="lab-65-oci-budget-infographic" src="https://github.com/user-attachments/assets/6dcdaf28-fd36-404d-8e2d-f67ba8c04cf6" />
