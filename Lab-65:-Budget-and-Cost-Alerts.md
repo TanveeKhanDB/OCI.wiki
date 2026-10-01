@@ -114,9 +114,6 @@ Revisit recipient lists and ownership whenever the team changes. Remove obsolete
 
 ---
 
-### Sources
-
-Inspired by [Lab 65 — Budget](https://github.com/AnjaneeSingh2/Oracle-Cloud-Infrastructure/wiki/LAB-65-%E2%80%90-Budget), with independently structured explanations, examples, verification, and troubleshooting. Technical references are linked above.
 
 ## Visual recap: OCI budget workflow
 
