@@ -14,6 +14,9 @@ Important distinction: Datadog isn't built into OCI — it's an external SaaS pl
 
 **Auto-discovery** — automatically detects new OCI resources and compartments, no manual reconfiguration as infrastructure grows
 
+<img width="1915" height="821" alt="Datadog and OCI integration workflow" src="https://github.com/user-attachments/assets/953948e1-5a41-429a-8b53-827572469bcc" />
+
+
 **Deep agent-based metrics** — installing the Datadog Agent on Compute instances unlocks sub-second CPU/memory/disk metrics, process-level visibility, and distributed tracing
 
 **Specialized dashboards** — GPU monitoring (for AI/ML workloads), Database Monitoring, Cloud Cost Management, Cloud SIEM
