@@ -1,5 +1,3 @@
-> **TH 11 · Migration planning workbook**  
-> Four migration situations, one method for proving that a workload is ready to move.
 
 ## Lab mission
 
@@ -254,6 +252,3 @@ Include the inventory, all four scenario worksheets, HLD/LLD, compatibility deci
 
 ---
 
-### Reading and provenance
-
-Independently written exercises and a new workbook structure informed by the [migration scenarios reference](https://github.com/AnjaneeSingh2/Oracle-Cloud-Infrastructure/wiki/TH-11-%E2%80%90-Document-different-scenario-&-steps-for-migration). Technical links appear in the relevant cases. Verify current support, regional availability and licensing for the actual environment before execution.
