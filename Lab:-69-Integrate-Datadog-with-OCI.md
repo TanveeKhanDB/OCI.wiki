@@ -47,6 +47,9 @@ Fill all these below mentioned details and save the Keys it will not appear agai
 <img width="1886" height="572" alt="image" src="https://github.com/user-attachments/assets/6ae0cb45-eb54-4065-9dc6-435ced640011" />
 <img width="1237" height="735" alt="image" src="https://github.com/user-attachments/assets/6da9f738-192b-4fe3-844f-e1fbcf8c489f" />
 <img width="1046" height="772" alt="image" src="https://github.com/user-attachments/assets/10251ca6-1d85-4c01-be7c-c185ef8f63ea" />
+Once done with these will get confirmation email form Oracle:
+<img width="1127" height="677" alt="image" src="https://github.com/user-attachments/assets/5cc0d18e-9fe4-43fb-8191-4aa830f02993" />
+
 
 **Step:03 Once job request done and logs created go back and check in Datadog its showing connect with my tanancy:**
 <img width="1297" height="792" alt="image" src="https://github.com/user-attachments/assets/be48e0b0-8a04-43a7-b54f-81f410662233" />
