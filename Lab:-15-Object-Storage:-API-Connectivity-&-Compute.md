@@ -56,7 +56,9 @@ sudo dnf install python3-pip
 python3 -m pip install oci-cli --upgrade
 ````
 
-
+````
+/usr/local/bin/oci setup config
+````
 
 <img width="1890" height="467" alt="image" src="https://github.com/user-attachments/assets/16c9ff0c-0b91-4ba1-8542-4596c44daa3e" />
 
