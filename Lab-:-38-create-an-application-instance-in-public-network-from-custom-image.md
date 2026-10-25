@@ -36,7 +36,7 @@ Easily launch multiple identical servers for load balancing or high availability
 
 
 <img width="268" height="143" alt="image" src="https://github.com/user-attachments/assets/caa6b65c-7cea-400a-be89-b08582df61a8" />
-***
+
 
 # What is hardened server in OCI
 
@@ -49,7 +49,9 @@ A hardened server is a server that has been securely configured and optimized to
 Prior to creating a custom image, ensure that all necessary applications, software packages, and system configurations are installed and properly set up on the source instance. This guarantees that any new instance launched from the custom image will have the same pre-configured environment, minimizing manual configuration efforts and ensuring consistency across all deployments.
 
 
-````sudo yum install -y curl zip telnet httpd````
+````
+sudo yum install -y curl zip telnet httpd
+````
 
 **It will install the req software in our existing instance (Master_Server)**
 
@@ -59,7 +61,9 @@ Prior to creating a custom image, ensure that all necessary applications, softwa
 
 **Verfiy the installed application:**
 
-```yum list installed httpd curl telnet unzip firewalld```
+```
+yum list installed httpd curl telnet unzip firewalld
+```
 
 **It will show all the insatalled packed in our existing instance.**
 
