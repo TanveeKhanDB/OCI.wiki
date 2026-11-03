@@ -4,9 +4,9 @@
 
 **Encryption of Block volume can be done in two way.**
 
-`At the creation of boot volume`
+`At the creation of block volume`
 
-`After creation of boot volume`
+`After creation of block volume`
 
 # Step to assign CMK while creating Block volume:
 
