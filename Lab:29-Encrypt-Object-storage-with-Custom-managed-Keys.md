@@ -5,14 +5,14 @@
 **Encryption of object storage can be done in two way.**
 
 
-`At the creation of object storage (bucket)`
+1. `At the creation of object storage (bucket)`
 
 
-`After creation of  object storage (bucket)`
+1. `After creation of  object storage (bucket)`
 
 ***
 
-# Steps to perform Encrypt of Object storage with Custom managed Keys while creation:
+# 1. Steps to perform Encrypt of Object storage with Custom managed Keys while creation:
 
 <img width="1810" height="706" alt="image" src="https://github.com/user-attachments/assets/310915e2-76c0-4e40-8ded-8722141add92" />
 
@@ -26,7 +26,9 @@
 
 `Getting error:` **As two service also needs permission to communicate with each other hence below mentioned policy need to assing.**
 
-`Allow service objectstorage-eu-frankfurt-1 to use keys in compartment Hub_storage_and_compute_compartment`
+```
+Allow service objectstorage-eu-frankfurt-1 to use keys in compartment Hub_storage_and_compute_compartment
+```
 
 <img width="1891" height="805" alt="image" src="https://github.com/user-attachments/assets/be1ae05d-e2e5-4681-aa18-0e4df132e7be" />
 
@@ -34,7 +36,7 @@
 <img width="1597" height="778" alt="image" src="https://github.com/user-attachments/assets/ec7ff823-4772-4d0b-85e3-5cdf361e84a8" />
 
 
-# Steps to perform Encrypt of Object storage with Custom managed Keys after creation:
+# 2.Steps to perform Encrypt of Object storage with Custom managed Keys after creation:
 
 
 <img width="1907" height="885" alt="image" src="https://github.com/user-attachments/assets/55038e91-1ef4-4681-94d0-4a9a6bb48311" />
