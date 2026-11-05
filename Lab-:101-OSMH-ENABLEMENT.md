@@ -1,4 +1,4 @@
-# What is OSMH ENABLEMENT:
+# What is OSMH :
 **OSMH (OS Management Hub) is an OCI service that allows administrators to manage, update, and patch multiple servers from one central console.**
 In simple words: Instead of logging in to every VM separately to install updates, OSMH helps you manage updates centrally.
 
