@@ -4,6 +4,8 @@ In simple words: Instead of logging in to every VM separately to install updates
 
 OSMH is an OCI service used to centrally manage OS patching, security updates, and software packages across multiple compute instances, including supported private-network and on-premises servers."
 
+<img width="1197" height="480" alt="image" src="https://github.com/user-attachments/assets/5cab8b41-1d04-4437-b304-0594a73a51af" />
+
 **Real-world example**
 Suppose your company has 50 Linux servers running in OCI.
 
