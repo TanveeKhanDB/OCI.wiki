@@ -1,8 +1,17 @@
-## OCI spending control: plan, monitor, respond
+## OCI Budget
 
+OCI Budget is a cost-control feature used to set a planned spending limit for OCI resources and generate alerts when the spending reaches a defined threshold.
 
+Simple Example
 
-Create a monthly spending monitor with an early forecast warning and a critical actual-spend alert. This lab uses a budget of **100 in the Console's displayed currency**; choose an amount appropriate for your environment.
+If we set:
+
+• Budget Amount: SGD 1000
+
+• Alert Threshold: 70%
+
+When the actual spending reaches SGD 700, OCI can generate a budget alert.
+
 
 > **A budget is a soft limit.** Resources continue running after the threshold is crossed. An alert is a signal to investigate, not an automatic shutdown mechanism.
 
@@ -121,7 +130,7 @@ Example thresholds below are a starting point; choose values that fit your workl
 
 <img width="1024" height="1536" alt="lab-65-oci-budget-infographic" src="https://github.com/user-attachments/assets/6dcdaf28-fd36-404d-8e2d-f67ba8c04cf6" />
 
-Steps by step process to create Budget for Production departerment for my tanancy. 
+# Steps by step process to create Budget for Production departerment for my tanancy. 
 ## Step:1
 <img width="1919" height="391" alt="image" src="https://github.com/user-attachments/assets/28da0355-7bcc-4907-8179-509c6fe71779" />
 
