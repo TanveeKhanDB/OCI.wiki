@@ -1,6 +1,6 @@
 ## OCI spending control: plan, monitor, respond
 
-**Lab 65 • Practical guide**
+
 
 Create a monthly spending monitor with an early forecast warning and a critical actual-spend alert. This lab uses a budget of **100 in the Console's displayed currency**; choose an amount appropriate for your environment.
 
@@ -120,3 +120,19 @@ Revisit recipient lists and ownership whenever the team changes. Remove obsolete
 Example thresholds below are a starting point; choose values that fit your workload.
 
 <img width="1024" height="1536" alt="lab-65-oci-budget-infographic" src="https://github.com/user-attachments/assets/6dcdaf28-fd36-404d-8e2d-f67ba8c04cf6" />
+
+Steps by step process to create Budget for Production departerment for my tanancy. 
+## Step:1
+<img width="1919" height="391" alt="image" src="https://github.com/user-attachments/assets/28da0355-7bcc-4907-8179-509c6fe71779" />
+
+
+## Step:2
+
+<img width="1047" height="686" alt="image" src="https://github.com/user-attachments/assets/cd9758f7-530c-4c16-833c-6b49234355c7" />
+<img width="1025" height="600" alt="image" src="https://github.com/user-attachments/assets/5499c309-86b5-476c-8f71-7d4ed5bb7fd6" />
+<img width="1410" height="516" alt="image" src="https://github.com/user-attachments/assets/cbfcfb71-a5fc-4659-9e1a-466fb7d4a0d6" />
+
+## Step:3 Validation:
+
+<img width="1482" height="57" alt="image" src="https://github.com/user-attachments/assets/c6d326ec-52e0-4a0f-a9dc-85caabb119f7" />
+
