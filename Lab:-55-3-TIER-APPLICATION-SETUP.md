@@ -81,3 +81,5 @@ ALB:
 <img width="1407" height="542" alt="image" src="https://github.com/user-attachments/assets/3b316c63-6277-42a4-b676-8a539b31495d" />
 
 
+Final output:
+<img width="1802" height="861" alt="image" src="https://github.com/user-attachments/assets/e73b40dc-7cb6-4ffc-92b3-33a5ee18be74" />
