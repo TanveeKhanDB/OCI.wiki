@@ -130,49 +130,52 @@ Key benefit: The application and database remain protected from direct Internet 
 ***
 # Step by step confiquration in OCI Console:
 
-VCN Creation:
+## VCN Creation:
 <img width="1825" height="427" alt="image" src="https://github.com/user-attachments/assets/1633be93-c6c5-4bd8-84bc-049b03e0b97a" />
-Subnet details
+
+
+## Subnet details
 <img width="1230" height="632" alt="image" src="https://github.com/user-attachments/assets/bcfa914d-8950-4561-a74a-003d86c69282" />
 
 
 <img width="1492" height="527" alt="image" src="https://github.com/user-attachments/assets/51b48b8a-53ab-4a24-8ad6-d70fbd048da0" />
 
-Rout table details:
+## Rout table details:
+
 <img width="1277" height="621" alt="image" src="https://github.com/user-attachments/assets/cc901ea5-821d-489e-b073-034a0de584fb" />
 
-## * Web Layer:
+## Web Layer:
 
 
 <img width="1412" height="515" alt="image" src="https://github.com/user-attachments/assets/cf3c816e-7c5d-4307-970a-d5d776f238fd" />
 
-## * App Layer:
+## App Layer:
 <img width="1366" height="515" alt="image" src="https://github.com/user-attachments/assets/ff8bffa2-94b3-49fa-a163-7c8043b5dab6" />
 
 
-## * DB Layer:
+## DB Layer:
 <img width="1387" height="507" alt="image" src="https://github.com/user-attachments/assets/1deaff03-9ff7-41d7-aa45-06338a05842a" />
 
 
 ## Security List details:
-## * DBlayer Security list:
+### DB layer Security list:
 <img width="1232" height="637" alt="image" src="https://github.com/user-attachments/assets/d7af5d75-34aa-45f5-984e-f0964dd64354" />
 <img width="1575" height="457" alt="image" src="https://github.com/user-attachments/assets/249fbc99-75bc-4d4a-be71-3f878deb3244" />
 <img width="1555" height="272" alt="image" src="https://github.com/user-attachments/assets/56dbb6b7-d993-41f1-9944-e6017908810c" />
 
-## * Web layer Security list:
+### Web layer Security list:
 
 <img width="1572" height="617" alt="image" src="https://github.com/user-attachments/assets/8e1a9f4d-c676-4b1d-a895-768372470533" />
 <img width="1581" height="282" alt="image" src="https://github.com/user-attachments/assets/89e994be-b075-4fc5-938c-95eab8f7e647" />
 
-## * App layer security list:
+### App layer security list:
 <img width="1567" height="672" alt="image" src="https://github.com/user-attachments/assets/28fc2f91-85ea-457c-b052-3a68e0c942f6" />
 <img width="1577" height="276" alt="image" src="https://github.com/user-attachments/assets/86a1b42a-7565-470a-8f69-cb9ca39b044c" />
 
 
 
- 2.Step:
-ALB:
+
+## Application Load balancer:
 <img width="1665" height="441" alt="image" src="https://github.com/user-attachments/assets/18c14b4a-4fcf-4fa7-990a-bd754e200624" />
 
 <img width="1572" height="786" alt="image" src="https://github.com/user-attachments/assets/4b4d3205-8f46-40e3-b04e-da397f82c4ed" />
@@ -183,5 +186,5 @@ ALB:
 <img width="1407" height="542" alt="image" src="https://github.com/user-attachments/assets/3b316c63-6277-42a4-b676-8a539b31495d" />
 
 
-Final output:
+## Final output:
 <img width="1802" height="861" alt="image" src="https://github.com/user-attachments/assets/e73b40dc-7cb6-4ffc-92b3-33a5ee18be74" />
