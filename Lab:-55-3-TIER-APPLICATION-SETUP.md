@@ -55,7 +55,7 @@ Key benefit: The application and database remain protected from direct Internet 
 
 | Parameter | Configuration |
 |---|---|
-| Name | `Flipcart_ALB` |
+| Name | `Flipcart_ALB` 129.158.195.58 |
 | Type | Public Load Balancer |
 | Layer | Web |
 | Subnet | `Web_Subnet` |
