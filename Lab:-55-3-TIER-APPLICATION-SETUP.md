@@ -37,7 +37,7 @@ Key benefit: The application and database remain protected from direct Internet 
 | Parameter | Configuration |
 |---|---|
 | Cloud Provider | Oracle Cloud Infrastructure |
-| VCN | `Flip_VCN` |
+| VCN Name | `Flip_VCN` |
 | VCN CIDR | `192.168.0.0/16` |
 | Compute Compartment | `Flipcart_Compute_N_Storage` |
 | Network Compartment | `Flipcart_Network_Compartment` |
@@ -158,8 +158,9 @@ Key benefit: The application and database remain protected from direct Internet 
 
 
 ## Security List details:
-### DB layer Security list:
 <img width="1232" height="637" alt="image" src="https://github.com/user-attachments/assets/d7af5d75-34aa-45f5-984e-f0964dd64354" />
+
+### DB layer Security list:
 <img width="1575" height="457" alt="image" src="https://github.com/user-attachments/assets/249fbc99-75bc-4d4a-be71-3f878deb3244" />
 <img width="1555" height="272" alt="image" src="https://github.com/user-attachments/assets/56dbb6b7-d993-41f1-9944-e6017908810c" />
 
