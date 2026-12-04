@@ -1,8 +1,22 @@
 # What is Security Zone in OCI:
 
-**Security Zones in OCI are a governance feature that lets you attach a strict set of security policies to a compartment — any resource created inside automatically must comply, or OCI blocks the action outright.**
+**OCI Security Zone is a preventive security feature in Oracle Cloud Infrastructure that ensures cloud resources follow defined security best practices within a compartment.**
+
+It works with a Security Zone Recipe, which contains a set of security policies. Whenever a user creates or modifies a resource within a Security Zone, OCI checks the requested operation against the configured policies.
+
+If the operation violates any enabled security policy, OCI denies the operation to prevent insecure configurations.
+
+`Interview Answer`
+
+**OCI Security Zone is a preventive security feature that enforces security policies on cloud resources within a compartment. It uses a Security Zone Recipe containing predefined security rules. Whenever a user creates or modifies a resource, OCI validates the operation against these rules. If any security policy is violated, OCI blocks the operation to maintain the security of the environment.**
+
+
+Remember: Security Zone = Preventive Security + Security Recipe + Policy Enforcement + Automatic Denial of Non-Compliant Operations.**
 
 **In other word OCI Security Zone is a compartment with strict security rules.**
+
+<img width="742" height="552" alt="image" src="https://github.com/user-attachments/assets/67553797-002e-4978-81c3-5c1d2bb09c00" />
+
 
 # Usage — what people actually use it for:
 
