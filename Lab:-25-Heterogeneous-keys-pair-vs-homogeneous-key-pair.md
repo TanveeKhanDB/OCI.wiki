@@ -6,6 +6,7 @@ In Oracle Cloud Infrastructure, these concepts are mainly used in:
 * Data Guard
 * Replication
 * Connectivity between systems
+<img width="480" height="522" alt="image" src="https://github.com/user-attachments/assets/9017cb87-5a21-48b3-86d0-47b689474b7b" />
 
 The idea is based on whether both systems are the same type or different types.
 
